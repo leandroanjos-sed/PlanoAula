@@ -1810,7 +1810,7 @@ export class PlanejamentoComponent {
 
   private formatarCaminho(aulas: string[]): string {
     return aulas
-      .map((conteudo, i) => `Aula ${i + 1}:\n${conteudo.trim()}`)
+      .map((conteudo, i) => `${(this.escola.value == 'CEJA' ? 'Semana' : 'Aula')} ${i + 1}:\n${conteudo.trim()}`)
       .join('\n');
   }
 }

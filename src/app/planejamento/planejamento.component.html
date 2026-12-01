@@ -116,7 +116,7 @@
                     }
                 </div>
                 <div class="col-4 p-1">
-                    <label for="inQuantidadeAulas" class="font-semibold">Quantidade de aulas:*</label>
+                    <label for="inQuantidadeAulas" class="font-semibold">Quantidade de {{(escola.value == 'CEJA' ? 'semanas' : 'aulas')}}:*</label>
                     <p-inputNumber id="inQuantidadeAulas" formControlName="quantidadeAulas" inputStyleClass="text-right"
                         class="w-full" styleClass="w-full" [showButtons]="true" [min]="0" [max]="100" />
                     @if (quantidadeAulas.invalid && (quantidadeAulas.dirty || quantidadeAulas.touched)) {
@@ -370,7 +370,7 @@
             <div formArrayName="caminhoMetodologico" class="flex flex-column gap-3">
                 @for (ctrl of caminhoMetodologico.controls; track $index) {
                 <div class="w-full">
-                    <label class="block mb-1 font-medium">Aula {{ $index + 1 }}</label>
+                    <label class="block mb-1 font-medium">{{(escola.value == 'CEJA' ? 'Semana' : 'Aula')}} {{ $index + 1 }}</label>
                     <input type="text" pInputText class="w-full" [formControlName]="$index"
                         [placeholder]="'Digite o caminho metodológico da aula ' + ($index + 1)" />
 
