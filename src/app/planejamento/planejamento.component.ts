@@ -1098,6 +1098,15 @@ export class PlanejamentoComponent {
     } else {
       this.planejamentoForm.removeControl('competenciaGeral');
     }
+
+    if(this.escola.value == 'CEJA'){
+      if(this.serieAno.value && this.serieAno.value[0].includes('Ensino Fundamental')){
+        this.habilidades = HabilidadeUtil.habilidadesAnosFinais.filter(t=> t.Ano.includes(this.serieAno.value[0].substring(0, 6)) && t.Disciplina.includes(event.value));
+      }
+      if(this.serieAno.value && this.serieAno.value[0].includes('Ensino Médio')){
+        this.habilidades = HabilidadeUtil.habilidadesEnsinoMedio.filter(t=> t.Area == this.areaCeja?.value);
+      }
+    }
   }
 
   onChangeCompetencia(event: ListboxChangeEvent) {
@@ -1581,6 +1590,11 @@ export class PlanejamentoComponent {
         : dados.disciplina) ?? '',
     ]);
     body.push(['Professor', dados.professor ?? '']);
+    
+    if(isEnsinoTecnico && dados.competenciaGeral){
+      body.push(['Competência Geral', dados.competenciaGeral[0]?.competencia_geral ?? '']);
+    }
+
     body.push([
       'Competências       específicas da área',
       dados.competencia
@@ -1629,9 +1643,7 @@ export class PlanejamentoComponent {
         dados.habilidade
           ?.map(
             (t: any) =>
-              (!t.Codigo?.includes('-') ? (t.Codigo ?? '') : '') +
-              ' - ' +
-              t.Habilidade,
+              (!t.Codigo?.includes('-') ? (t.Codigo ? t.Codigo + ' - ' : '') : '') + t.Habilidade,
           )
           ?.join('\n\n') ?? '',
       ]);
