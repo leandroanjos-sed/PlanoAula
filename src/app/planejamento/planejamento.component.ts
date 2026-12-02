@@ -214,10 +214,6 @@ export class PlanejamentoComponent {
     'Auditório',
     'Mesas de tênis ou xadrez',
     'Caixa de som',
-    'Animais para demonstração',
-    'Colmeias (abelhas com e sem ferrão)',
-    'Implementos e máquinas agrícolas',
-    'Instrumentos para coleta de materiais para análise (química, física, bromatológica)',
   ];
 
   areasCeja = [
@@ -272,6 +268,18 @@ export class PlanejamentoComponent {
     }
   }
 
+  private readonly recursoValidator = minimoPreenchidos(
+    ['recurso', 'outrosRecursos'],
+    1,
+    'recursoObrigatorio',
+  );
+
+  private readonly referenciaValidator = minimoPreenchidos(
+    ['referencia', 'outrasReferencias'],
+    1,
+    'referenciaObrigatoria',
+  );
+
   planejamentoForm: FormGroup = new FormGroup(
     {
       escola: new FormControl(undefined, Validators.required),
@@ -304,10 +312,7 @@ export class PlanejamentoComponent {
       naoPossuiAdaptacaoCurricular: new FormControl(false),
       recurso: new FormControl(),
       outrosRecursos: new FormControl(),
-      criteriosAvaliacao: new FormControl(undefined, [
-        Validators.required,
-        Validators.minLength(1),
-      ]),
+      criteriosAvaliacao: new FormControl(),
       criteriosAvaliacaoCurriculoDigital: new FormControl(),
       instrumento: new FormControl(undefined, [
         Validators.required,
@@ -317,18 +322,7 @@ export class PlanejamentoComponent {
       outrasReferencias: new FormControl(),
     },
     {
-      validators: [
-        minimoPreenchidos(
-          ['referencia', 'outrasReferencia'],
-          1,
-          'referenciaObrigatoria',
-        ),
-        minimoPreenchidos(
-          ['recurso', 'outrosRecursos'],
-          1,
-          'recursoObrigatorio',
-        ),
-      ],
+      validators: [this.referenciaValidator, this.recursoValidator],
     },
   );
 
@@ -426,6 +420,12 @@ export class PlanejamentoComponent {
   get areaCeja() {
     return this.planejamentoForm.get('areaCeja');
   }
+  get temaGerador() {
+    return this.planejamentoForm.get('temaGerador');
+  }
+  get questaoMotriz() {
+    return this.planejamentoForm.get('questaoMotriz');
+  }
 
   exibirOsCampos() {
     if (
@@ -464,8 +464,29 @@ export class PlanejamentoComponent {
       this.seriesAnosSelecionaveis = this.seriesAnos;
     }
 
+    if (event.value?.includes('CEDUP')) {
+      this.recursos.push(
+        ...[
+          'Animais para demonstração',
+          'Colmeias (abelhas com e sem ferrão)',
+          'Implementos e máquinas agrícolas',
+          'Instrumentos para coleta de materiais para análise (química, física, bromatológica)',
+        ],
+      );
+      this.recursos = [...this.recursos];
+    } else {
+      this.recursos = this.recursos.slice(0, 24);
+    }
+
     if (event.value?.includes('CEJA')) {
+      this.serieAno.setValue(undefined);
+      this.disciplina.setValue(undefined);
+
       this.competencia.removeValidators([
+        Validators.required,
+        Validators.minLength(1),
+      ]);
+      this.criteriosAvaliacao.removeValidators([
         Validators.required,
         Validators.minLength(1),
       ]);
@@ -473,14 +494,29 @@ export class PlanejamentoComponent {
         'areaCeja',
         new FormControl(undefined, Validators.required),
       );
+      this.planejamentoForm.addControl(
+        'questaoMotriz',
+        new FormControl(undefined, Validators.required),
+      );
+      this.planejamentoForm.addControl(
+        'temaGerador',
+        new FormControl(undefined, Validators.required),
+      );
+      this.planejamentoForm.removeValidators(this.recursoValidator);
     } else {
       this.competencia.addValidators([
         Validators.required,
         Validators.minLength(1),
       ]);
+      this.criteriosAvaliacao.addValidators([
+        Validators.required,
+        Validators.minLength(1),
+      ]);
       this.planejamentoForm.removeControl('areaCeja');
+      this.planejamentoForm.removeControl('questaoMmotriz');
+      this.planejamentoForm.removeControl('temaGerador');
     }
-    this.competencia.updateValueAndValidity();
+    this.planejamentoForm.updateValueAndValidity();
   }
 
   onChangeSerieAnos(event: DropdownChangeEvent) {
@@ -759,10 +795,13 @@ export class PlanejamentoComponent {
         ];
       } else if (event?.value?.startsWith('4')) {
         this.disciplinas = [
-          { label: 'Estágio Curricular Obrigatório', value: {
+          {
+            label: 'Estágio Curricular Obrigatório',
+            value: {
               disciplina: 'Estágio Curricular Obrigatório',
               competenciasGerais: [24],
-            }, },
+            },
+          },
         ];
       }
     } else {
@@ -779,67 +818,129 @@ export class PlanejamentoComponent {
 
     //Preencher opções Habilidades do currículo digital
     //Como começou a ser implmentado agora apenas o sexto e sétimo ano estão no tempo correto.
-    if (
-      event?.value?.includes('6º Ano')
-    ) {
+    if (event?.value?.includes('6º Ano')) {
       this.habilidadesCurriculoDigital =
-        HabilidadeUtil.habilidadesCurriculoDigital.filter((t) =>
-          t.Serie == '6º Ano'
+        HabilidadeUtil.habilidadesCurriculoDigital.filter(
+          (t) => t.Serie == '6º Ano',
         );
       return;
     } else {
       this.habilidadesCurriculoDigital =
         HabilidadeUtil.habilidadesCurriculoDigital.filter(
-          (t) => t.Serie == '7º Ano'
+          (t) => t.Serie == '7º Ano',
         );
     }
 
-    if(event?.value?.includes('Ensino Técnico')){
-      if(event?.value?.includes('1º Ano')) {
-        this.referencias.push('CASTRO, F. S.; VASCONCELOS, P. R. Zootecnia e produção de ruminantes e não ruminantes. Porto Alegre: SAGAH, 2019.');
-        this.referencias.push('CONEA. A proposta catarinense para o ensino técnico agrícola no Brasil. Conselho Estadual de Ensino Agrícola de Santa Catarina (CONEA). ');
-        this.referencias.push('CONSELHO ESTADUAL DE ENSINO AGRÍCOLA DE SANTA CATARINA (CONEA) (Org.). A proposta catarinense para o ensino Técnico Agrícola no Brasil. Blumenau, SC: IFC, 2018. 256 p. ISBN 978-85-5644-018-1.');
-        this.referencias.push('EMPRESA DE PESQUISA AGROPECUÁRIA E EXTENSÃO RURAL DE SANTA CATARINA (EPAGRI). Fruticultura: relatórios e indicadores regionais da fruticultura catarinense. Florianópolis: Epagri/Cepa, 2026. Disponível em: Portal Epagri/Cepa - Fruticultura.');
-        this.referencias.push('FACHINELLO, José Carlos; NACHTIGAL, Jair Costa; KERSTEN, Elio. Fruticultura: fundamentos e práticas. Pelotas: Editora UFPel, 2008. Disponível em: Repositório UFPel - Livro Fruticultura Geral.');
-        this.referencias.push('FAILS, A. D.; MAGEE, C. Frandson: anatomia e fisiologia dos animais de produção. 8. ed. Rio de Janeiro: Guanabara Koogan, 2019.');
-        this.referencias.push('FERREIRA, Marcos David (Ed.). Colheita e beneficiamento de frutas e hortaliças. São Carlos: Embrapa Instrumentação Agropecuária, 2008. Disponível em: Repositório Alice Embrapa - Colheita e Beneficiamento.');
-        this.referencias.push('KICHEL, Armindo Neivo et al. Diagnóstico para o planejamento da propriedade. Campo Grande: Embrapa Gado de Corte, 2011.(Documentos, 183). Disponível em: Infoteca-e Embrapa – Documentos 183. Acesso em: 24 nov. 2026.');
-        this.referencias.push('Manual de horticultura orgânica. Souza, Jacimar Luis. 2ª edição. Aprenda fácil Editora.  Viçosa MG 834 p.  2006.');
-        this.referencias.push('MEDEIROS, Flávio Benilton da Silva. Economia e administração rural. Londrina: Editora e Distribuidora Educacional S.A., 2019. Disponível em: Repositório KLS - Economia e Administração Rural. Acesso em: 24 nov. 2026.');
-        this.referencias.push('Produção de mudas de hortaliças. Borne, Henrique Boni. Editora Agropecuária. 139 p. 1999.  Brasília, 2018.');
-        this.referencias.push('SERVIÇO NACIONAL DE APRENDIZAGEM RURAL (SENAR). Gestão rural: planejamento, organização, direção e controle de propriedades rurais. Curitiba: FAEP/SENAR-PR, 2023. Disponível em: Sistema FAEP - Cartilha Gestão Rural. Acesso em: 24 nov. 2026.');
-        this.referencias.push('Sistema de plantio direto de hortaliças. Organizadores;Jamil Abdalla Fayad, Valdemar Ari, Jucinei José Comin, Álvaro Luiz Mafra, Darlan Rodrigo Marqhesi. 1 ediçãoSão Paulo-SP. Expressão popular 2029 432 p.');
+    if (event?.value?.includes('Ensino Técnico')) {
+      if (event?.value?.includes('1º Ano')) {
+        this.referencias.push(
+          'CASTRO, F. S.; VASCONCELOS, P. R. Zootecnia e produção de ruminantes e não ruminantes. Porto Alegre: SAGAH, 2019.',
+        );
+        this.referencias.push(
+          'CONEA. A proposta catarinense para o ensino técnico agrícola no Brasil. Conselho Estadual de Ensino Agrícola de Santa Catarina (CONEA). ',
+        );
+        this.referencias.push(
+          'CONSELHO ESTADUAL DE ENSINO AGRÍCOLA DE SANTA CATARINA (CONEA) (Org.). A proposta catarinense para o ensino Técnico Agrícola no Brasil. Blumenau, SC: IFC, 2018. 256 p. ISBN 978-85-5644-018-1.',
+        );
+        this.referencias.push(
+          'EMPRESA DE PESQUISA AGROPECUÁRIA E EXTENSÃO RURAL DE SANTA CATARINA (EPAGRI). Fruticultura: relatórios e indicadores regionais da fruticultura catarinense. Florianópolis: Epagri/Cepa, 2026. Disponível em: Portal Epagri/Cepa - Fruticultura.',
+        );
+        this.referencias.push(
+          'FACHINELLO, José Carlos; NACHTIGAL, Jair Costa; KERSTEN, Elio. Fruticultura: fundamentos e práticas. Pelotas: Editora UFPel, 2008. Disponível em: Repositório UFPel - Livro Fruticultura Geral.',
+        );
+        this.referencias.push(
+          'FAILS, A. D.; MAGEE, C. Frandson: anatomia e fisiologia dos animais de produção. 8. ed. Rio de Janeiro: Guanabara Koogan, 2019.',
+        );
+        this.referencias.push(
+          'FERREIRA, Marcos David (Ed.). Colheita e beneficiamento de frutas e hortaliças. São Carlos: Embrapa Instrumentação Agropecuária, 2008. Disponível em: Repositório Alice Embrapa - Colheita e Beneficiamento.',
+        );
+        this.referencias.push(
+          'KICHEL, Armindo Neivo et al. Diagnóstico para o planejamento da propriedade. Campo Grande: Embrapa Gado de Corte, 2011.(Documentos, 183). Disponível em: Infoteca-e Embrapa – Documentos 183. Acesso em: 24 nov. 2026.',
+        );
+        this.referencias.push(
+          'Manual de horticultura orgânica. Souza, Jacimar Luis. 2ª edição. Aprenda fácil Editora.  Viçosa MG 834 p.  2006.',
+        );
+        this.referencias.push(
+          'MEDEIROS, Flávio Benilton da Silva. Economia e administração rural. Londrina: Editora e Distribuidora Educacional S.A., 2019. Disponível em: Repositório KLS - Economia e Administração Rural. Acesso em: 24 nov. 2026.',
+        );
+        this.referencias.push(
+          'Produção de mudas de hortaliças. Borne, Henrique Boni. Editora Agropecuária. 139 p. 1999.  Brasília, 2018.',
+        );
+        this.referencias.push(
+          'SERVIÇO NACIONAL DE APRENDIZAGEM RURAL (SENAR). Gestão rural: planejamento, organização, direção e controle de propriedades rurais. Curitiba: FAEP/SENAR-PR, 2023. Disponível em: Sistema FAEP - Cartilha Gestão Rural. Acesso em: 24 nov. 2026.',
+        );
+        this.referencias.push(
+          'Sistema de plantio direto de hortaliças. Organizadores;Jamil Abdalla Fayad, Valdemar Ari, Jucinei José Comin, Álvaro Luiz Mafra, Darlan Rodrigo Marqhesi. 1 ediçãoSão Paulo-SP. Expressão popular 2029 432 p.',
+        );
         this.referencias = this.referencias;
       }
-      if(event?.value?.includes('2º Ano')) {
-        this.referencias.push('BERNARDO, Salassier; MANTOVANI, Everardo Chartuni; SILVA, Demetrius David da; SOARES, Antônio Alves. Manual de irrigação. 9. ed. Viçosa: Editora UFV, 2019. Disponível em: Editora UFV - Manual de Irrigação.');
-        this.referencias.push('COELHO, Eugênio Ferreira; COELHO FILHO, Maurício Antônio; OLIVEIRA, Sérgio Luiz de. Métodos de irrigação e quimigação. Cruz das Almas: Embrapa Mandioca e Fruticultura, 2007. (Circular Técnica, 86). Disponível em: Infoteca-e Embrapa - Circular Técnica 86.');
-        this.referencias.push('CONSELHO ESTADUAL DE ENSINO AGRÍCOLA DE SANTA CATARINA (CONEA) (Org.). A proposta catarinense para o ensino Técnico Agrícola no Brasil. Blumenau, SC: IFC, 2018. 256 p. ISBN 978-85-5644-018-1.');
-        this.referencias.push('FERREIRA, Valber Mendes. Irrigação e drenagem. Teresina: Instituto Federal do Piauí (IFPI) / Rede e-Tec Brasil, 2011. Disponível em: Biblioteca AGPTEA - Irrigação e Drenagem.');
-        this.referencias.push('Manual de Entomologia Agrícola. Gallo, Domingos. Editora Agronômica Ceres, 1988. 649 p.');
-        this.referencias.push('Manual de horticultura orgânica. Souza, Jacimar Luis. 2ª edição. Aprenda fácil Editora.  Viçosa MG 834 p.  2006.');
-        this.referencias.push('Sistema de plantio direto de hortaliças. Organizadores;Jamil Abdalla Fayad, Valdemar Ari, Jucinei José Comin, Álvaro Luiz Mafra, Darlan Rodrigo Marqhesi. 1 ediçãoSão Paulo-SP  Expressão popular 2029 432 p.');
+      if (event?.value?.includes('2º Ano')) {
+        this.referencias.push(
+          'BERNARDO, Salassier; MANTOVANI, Everardo Chartuni; SILVA, Demetrius David da; SOARES, Antônio Alves. Manual de irrigação. 9. ed. Viçosa: Editora UFV, 2019. Disponível em: Editora UFV - Manual de Irrigação.',
+        );
+        this.referencias.push(
+          'COELHO, Eugênio Ferreira; COELHO FILHO, Maurício Antônio; OLIVEIRA, Sérgio Luiz de. Métodos de irrigação e quimigação. Cruz das Almas: Embrapa Mandioca e Fruticultura, 2007. (Circular Técnica, 86). Disponível em: Infoteca-e Embrapa - Circular Técnica 86.',
+        );
+        this.referencias.push(
+          'CONSELHO ESTADUAL DE ENSINO AGRÍCOLA DE SANTA CATARINA (CONEA) (Org.). A proposta catarinense para o ensino Técnico Agrícola no Brasil. Blumenau, SC: IFC, 2018. 256 p. ISBN 978-85-5644-018-1.',
+        );
+        this.referencias.push(
+          'FERREIRA, Valber Mendes. Irrigação e drenagem. Teresina: Instituto Federal do Piauí (IFPI) / Rede e-Tec Brasil, 2011. Disponível em: Biblioteca AGPTEA - Irrigação e Drenagem.',
+        );
+        this.referencias.push(
+          'Manual de Entomologia Agrícola. Gallo, Domingos. Editora Agronômica Ceres, 1988. 649 p.',
+        );
+        this.referencias.push(
+          'Manual de horticultura orgânica. Souza, Jacimar Luis. 2ª edição. Aprenda fácil Editora.  Viçosa MG 834 p.  2006.',
+        );
+        this.referencias.push(
+          'Sistema de plantio direto de hortaliças. Organizadores;Jamil Abdalla Fayad, Valdemar Ari, Jucinei José Comin, Álvaro Luiz Mafra, Darlan Rodrigo Marqhesi. 1 ediçãoSão Paulo-SP  Expressão popular 2029 432 p.',
+        );
         this.referencias = this.referencias;
       }
-      if(event?.value?.includes('3º Ano')) {
-        this.referencias.push('ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS (ABNT). ABNT NBR 13133: execução de levantamento topográfico — procedimento. 2. ed. Rio de Janeiro: ABNT, 2021. Disponível em: Catálogo ABNT – NBR 13133.');
-        this.referencias.push('BORGES, Gladstone Carrijo; NASCIMENTO, Márcio de Souza. Apostila de desenho técnico. Curitiba: Universidade Federal do Paraná (UFPR), 2014. Disponível em: Repositório UFPR - Apostila de Desenho Técnico.');
-        this.referencias.push('Callado Antônio André Cunha; Agronegócio, 3 edição São Paulo – SP Editora Atlas S.A. 2011 203 p.');
-        this.referencias.push('Compêndio de defensivos Agrícolas Andrei Edmondo; 8 edição São Paulo-SP 2009 Organizações Andrei editor Ltda. 1378 p.');
-        this.referencias.push('CONSELHO ESTADUAL DE ENSINO AGRÍCOLA DE SANTA CATARINA (CONEA) (Org.). A proposta catarinense para o ensino Técnico Agrícola no Brasil. Blumenau, SC: IFC, 2018. 256 p. ISBN 978-85-5644-018-1.');
-        this.referencias.push('Economia Agrícola; Principios Basicos e Aplicações Judas Tadeu Grassi Mendes Curitiba  scientia et labor 1989 ;399p');
-        this.referencias.push('MACHADO JÚNIOR, José. Topografia e agricultura de precisão. [S.l.]: Biblioteca AGPTEA, [202-]. Disponível em: Biblioteca AGPTEA - Topografia e Agricultura de Precisão.');
-        this.referencias.push('Manual de Fitopatologia. Filho, Armando Bergamim. Editora Agronômica Ceres. 1995. 919 P.  Manual de Entomologia Agrícola. Gallo, Domingos. Editora Agronômica Ceres, 1988. 649 p.');
-        this.referencias.push('O novo Rural Brasileiro; Novas atividades V.6 José Graziano silva, Brasília DF 2004, editor Embrapa 308 p.');
-        this.referencias.push('Oliveira Djalma  PInho Rebouças  de, Manual de gestão das cooperativas Sçao Paulo SP, ed. Atlas 2011 5 edição 326 p.');
-        this.referencias.push('Véras Neto, Francisco quintilha, Cooperativismo; nova abordagem sócio-jurídica 1 ediççao 2001  Jiruá editota , Curitiba PR 384 p.');
+      if (event?.value?.includes('3º Ano')) {
+        this.referencias.push(
+          'ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS (ABNT). ABNT NBR 13133: execução de levantamento topográfico — procedimento. 2. ed. Rio de Janeiro: ABNT, 2021. Disponível em: Catálogo ABNT – NBR 13133.',
+        );
+        this.referencias.push(
+          'BORGES, Gladstone Carrijo; NASCIMENTO, Márcio de Souza. Apostila de desenho técnico. Curitiba: Universidade Federal do Paraná (UFPR), 2014. Disponível em: Repositório UFPR - Apostila de Desenho Técnico.',
+        );
+        this.referencias.push(
+          'Callado Antônio André Cunha; Agronegócio, 3 edição São Paulo – SP Editora Atlas S.A. 2011 203 p.',
+        );
+        this.referencias.push(
+          'Compêndio de defensivos Agrícolas Andrei Edmondo; 8 edição São Paulo-SP 2009 Organizações Andrei editor Ltda. 1378 p.',
+        );
+        this.referencias.push(
+          'CONSELHO ESTADUAL DE ENSINO AGRÍCOLA DE SANTA CATARINA (CONEA) (Org.). A proposta catarinense para o ensino Técnico Agrícola no Brasil. Blumenau, SC: IFC, 2018. 256 p. ISBN 978-85-5644-018-1.',
+        );
+        this.referencias.push(
+          'Economia Agrícola; Principios Basicos e Aplicações Judas Tadeu Grassi Mendes Curitiba  scientia et labor 1989 ;399p',
+        );
+        this.referencias.push(
+          'MACHADO JÚNIOR, José. Topografia e agricultura de precisão. [S.l.]: Biblioteca AGPTEA, [202-]. Disponível em: Biblioteca AGPTEA - Topografia e Agricultura de Precisão.',
+        );
+        this.referencias.push(
+          'Manual de Fitopatologia. Filho, Armando Bergamim. Editora Agronômica Ceres. 1995. 919 P.  Manual de Entomologia Agrícola. Gallo, Domingos. Editora Agronômica Ceres, 1988. 649 p.',
+        );
+        this.referencias.push(
+          'O novo Rural Brasileiro; Novas atividades V.6 José Graziano silva, Brasília DF 2004, editor Embrapa 308 p.',
+        );
+        this.referencias.push(
+          'Oliveira Djalma  PInho Rebouças  de, Manual de gestão das cooperativas Sçao Paulo SP, ed. Atlas 2011 5 edição 326 p.',
+        );
+        this.referencias.push(
+          'Véras Neto, Francisco quintilha, Cooperativismo; nova abordagem sócio-jurídica 1 ediççao 2001  Jiruá editota , Curitiba PR 384 p.',
+        );
         this.referencias = this.referencias;
       }
-      if(event?.value?.includes('4º Ano')){
-        this.referencias.push('CONSELHO ESTADUAL DE ENSINO AGRÍCOLA DE SANTA CATARINA (CONEA) (Org.). A proposta catarinense para o ensino Técnico Agrícola no Brasil. Blumenau, SC: IFC, 2018. 256 p. ISBN 978-85-5644-018-1.');
+      if (event?.value?.includes('4º Ano')) {
+        this.referencias.push(
+          'CONSELHO ESTADUAL DE ENSINO AGRÍCOLA DE SANTA CATARINA (CONEA) (Org.). A proposta catarinense para o ensino Técnico Agrícola no Brasil. Blumenau, SC: IFC, 2018. 256 p. ISBN 978-85-5644-018-1.',
+        );
       }
     } else {
-      if ( this.referencias.length > 5){
+      if (this.referencias.length > 5) {
         this.referencias = this.referencias.slice(0, 5);
       }
     }
@@ -1003,7 +1104,8 @@ export class PlanejamentoComponent {
     if (
       !this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
-        this.disciplina.value?.includes('Matemática'))
+        this.disciplina.value?.includes('Matemática')) &&
+      this.escola.value != 'CEJA'
     ) {
       this.recomposicaoAprendizagem.addValidators([
         Validators.required,
@@ -1075,9 +1177,11 @@ export class PlanejamentoComponent {
       this.onChangeCompetenciaGeral();
 
       this.habilidades = HabilidadeUtil.habilidadesTecnicoAgricola.filter(
-        (t) => 
+        (t) =>
           this.serieAno.value?.includes(t.ano) &&
-          this.disciplina.value?.disciplina?.toUpperCase().includes(t.disciplina),
+          this.disciplina.value?.disciplina
+            ?.toUpperCase()
+            .includes(t.disciplina),
       );
 
       //Disciplinas da grade antiga
@@ -1085,26 +1189,44 @@ export class PlanejamentoComponent {
         this.habilidades = HabilidadeUtil.habilidadesTecnicoAgricola.filter(
           (t) =>
             this.serieAno.value?.includes(t.ano) &&
-            this.disciplina.value?.disciplina?.toUpperCase().includes('Culturas Anuais'),
+            this.disciplina.value?.disciplina
+              ?.toUpperCase()
+              .includes('Culturas Anuais'),
         );
       }
       if (this.disciplina.value == 'Administração e Extensão Rural') {
         this.habilidades = HabilidadeUtil.habilidadesTecnicoAgricola.filter(
           (t) =>
             this.serieAno.value?.includes(t.ano) &&
-            this.disciplina.value?.disciplina?.toUpperCase().includes('Administração e Economia Rural'),
+            this.disciplina.value?.disciplina
+              ?.toUpperCase()
+              .includes('Administração e Economia Rural'),
         );
       }
     } else {
       this.planejamentoForm.removeControl('competenciaGeral');
     }
 
-    if(this.escola.value == 'CEJA'){
-      if(this.serieAno.value && this.serieAno.value[0].includes('Ensino Fundamental')){
-        this.habilidades = HabilidadeUtil.habilidadesAnosFinais.filter(t=> t.Ano.includes(this.serieAno.value[0].substring(0, 6)) && t.Disciplina.includes(event.value));
+    if (this.escola.value == 'CEJA') {
+      if (
+        this.serieAno.value &&
+        this.serieAno.value[0].includes('Ensino Fundamental')
+      ) {
+        this.habilidades = HabilidadeUtil.habilidadesAnosFinais.filter(
+          (t) =>
+            this.serieAno.value
+              .map((j: string) => j.substring(0, 2))
+              .some((s: string) => t.Ano.includes(s)) &&
+            event.value.includes(t.Disciplina),
+        );
       }
-      if(this.serieAno.value && this.serieAno.value[0].includes('Ensino Médio')){
-        this.habilidades = HabilidadeUtil.habilidadesEnsinoMedio.filter(t=> t.Area == this.areaCeja?.value);
+      if (
+        this.serieAno.value &&
+        this.serieAno.value[0].includes('Ensino Médio')
+      ) {
+        this.habilidades = HabilidadeUtil.habilidadesEnsinoMedio.filter(
+          (t) => t.Area == this.areaCeja?.value,
+        );
       }
     }
   }
@@ -1169,7 +1291,10 @@ export class PlanejamentoComponent {
     }
     this.habilidade.updateValueAndValidity();
 
-    if (this.disciplina.value || this.disciplina.value?.includes('Língua Portuguesa')) {
+    if (
+      this.disciplina.value ||
+      this.disciplina.value?.includes('Língua Portuguesa')
+    ) {
       this.habilidadesRecomposicaoAprendizagem =
         HabilidadeUtil.habilidadesAnosIniciais.filter((t) =>
           t.Disciplina.includes('Língua Portuguesa'),
@@ -1206,7 +1331,10 @@ export class PlanejamentoComponent {
       }
     }
 
-    if (this.disciplina.value || this.disciplina.value?.includes('Matemática')) {
+    if (
+      this.disciplina.value ||
+      this.disciplina.value?.includes('Matemática')
+    ) {
       this.habilidadesRecomposicaoAprendizagem =
         HabilidadeUtil.habilidadesAnosIniciais.filter((t) =>
           t.Disciplina.includes('Matemática'),
@@ -1239,7 +1367,7 @@ export class PlanejamentoComponent {
         summary: 'Aviso',
       });
     }
-    if(this.competenciaGeral?.value != undefined) {
+    if (this.competenciaGeral?.value != undefined) {
       this.competencias =
         CompetenciaUtil.competenciaEspecificasTecnicoAgricola.filter(
           (t) => t.Numero == this.competenciaGeral?.value[0]?.numero,
@@ -1268,8 +1396,7 @@ export class PlanejamentoComponent {
         );
     } else if (this.serieAno.value?.includes('Ensino Técnico')) {
       this.criteriosDeAvaliacao = CriterioUtil.criteriosTecnicoAgricola.filter(
-        (t) =>
-          this.habilidade.value?.some((r: any) => r.id == t.habilidade),
+        (t) => this.habilidade.value?.some((r: any) => r.id == t.habilidade),
       );
     }
 
@@ -1544,7 +1671,9 @@ export class PlanejamentoComponent {
 
     doc.setFontSize(14);
 
-    if (isEnsinoMedio) {
+    if (dados.escola == 'CEJA') {
+      doc.text('PLANO DE AULA', 89, 50);
+    } else if (isEnsinoMedio) {
       doc.text('PLANO DE AULA - ENSINO MÉDIO', 70, 50);
     } else if (isEnsinoFundamental) {
       doc.text('PLANO DE AULA', 89, 50);
@@ -1573,7 +1702,9 @@ export class PlanejamentoComponent {
       body: [
         [
           'Ano/série',
-          dados.serieAno?.split(',')[0] ?? '',
+          Array.isArray(dados.serieAno)
+            ? juntarComE(dados.serieAno.map((t: any) => t.split(',')[0]))
+            : (dados.serieAno?.split(',')[0] ?? ''),
           'Número de Aulas',
           dados.quantidadeAulas,
           'Período',
@@ -1590,22 +1721,28 @@ export class PlanejamentoComponent {
         : dados.disciplina) ?? '',
     ]);
     body.push(['Professor', dados.professor ?? '']);
-    
-    if(isEnsinoTecnico && dados.competenciaGeral){
-      body.push(['Competência Geral', dados.competenciaGeral[0]?.competencia_geral ?? '']);
+
+    if (isEnsinoTecnico && dados.competenciaGeral) {
+      body.push([
+        'Competência Geral',
+        dados.competenciaGeral[0]?.competencia_geral ?? '',
+      ]);
     }
 
-    body.push([
-      'Competências       específicas da área',
-      dados.competencia
-        ?.map((t: any) => t.Numero + ' - ' + t.Competencia)
-        ?.join('\n\n') ?? '',
-    ]);
+    if (dados.escola != 'CEJA') {
+      body.push([
+        'Competências       específicas da área',
+        dados.competencia
+          ?.map((t: any) => t.Numero + ' - ' + t.Competencia)
+          ?.join('\n\n') ?? '',
+      ]);
+    }
 
     if (
       !isEnsinoTecnico &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
-        this.disciplina.value?.includes('Matemática'))
+        this.disciplina.value?.includes('Matemática')) &&
+      dados.escola != 'CEJA'
     ) {
       body.push([
         'Competências       da Recomposição da Aprendizagem',
@@ -1643,7 +1780,11 @@ export class PlanejamentoComponent {
         dados.habilidade
           ?.map(
             (t: any) =>
-              (!t.Codigo?.includes('-') ? (t.Codigo ? t.Codigo + ' - ' : '') : '') + t.Habilidade,
+              (!t.Codigo?.includes('-')
+                ? t.Codigo
+                  ? t.Codigo + ' - '
+                  : ''
+                : '') + t.Habilidade,
           )
           ?.join('\n\n') ?? '',
       ]);
@@ -1677,7 +1818,8 @@ export class PlanejamentoComponent {
     if (
       !isEnsinoTecnico &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
-        this.disciplina.value?.includes('Matemática'))
+        this.disciplina.value?.includes('Matemática')) &&
+      dados.escola != 'CEJA'
     ) {
       body.push([
         'Habilidades de Recomposição da Aprendizagem',
@@ -1705,7 +1847,8 @@ export class PlanejamentoComponent {
     if (
       !isEnsinoTecnico &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
-        this.disciplina.value?.includes('Matemática'))
+        this.disciplina.value?.includes('Matemática')) &&
+      this.escola.value != 'CEJA'
     ) {
       body.push([
         'Objetos de conhecimento da recomposição',
@@ -1755,7 +1898,9 @@ export class PlanejamentoComponent {
       ]);
     }
     body.push([
-      'Instrumentos de Avaliação',
+      this.escola.value != 'CEJA'
+        ? 'Avaliação e Monitoramento'
+        : 'Instrumentos de Avaliação',
       juntarComE(dados.instrumento?.map((t: any) => t)) ?? '',
     ]);
     if (!dados.naoPossuiAdaptacaoCurricular) {
@@ -1810,7 +1955,10 @@ export class PlanejamentoComponent {
 
   private formatarCaminho(aulas: string[]): string {
     return aulas
-      .map((conteudo, i) => `${(this.escola.value == 'CEJA' ? 'Semana' : 'Aula')} ${i + 1}:\n${conteudo.trim()}`)
+      .map(
+        (conteudo, i) =>
+          `${this.escola.value == 'CEJA' ? 'Semana' : 'Aula'} ${i + 1}:\n${conteudo.trim()}`,
+      )
       .join('\n');
   }
 }

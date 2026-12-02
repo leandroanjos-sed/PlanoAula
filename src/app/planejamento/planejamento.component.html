@@ -116,7 +116,8 @@
                     }
                 </div>
                 <div class="col-4 p-1">
-                    <label for="inQuantidadeAulas" class="font-semibold">Quantidade de {{(escola.value == 'CEJA' ? 'semanas' : 'aulas')}}:*</label>
+                    <label for="inQuantidadeAulas" class="font-semibold">Quantidade de {{(escola.value == 'CEJA' ?
+                        'semanas' : 'aulas')}}:*</label>
                     <p-inputNumber id="inQuantidadeAulas" formControlName="quantidadeAulas" inputStyleClass="text-right"
                         class="w-full" styleClass="w-full" [showButtons]="true" [min]="0" [max]="100" />
                     @if (quantidadeAulas.invalid && (quantidadeAulas.dirty || quantidadeAulas.touched)) {
@@ -156,8 +157,9 @@
         </div>
         }
         <div class="col-12 p-2">
-            <span class="text-xl font-semibold">Competências</span><span class="text-color-secondary"> 
-                @if(escola.value?.includes('CEDUP') && serieAno.value?.includes('Ensino Técnico')) { (max. 3)} @else { (max. 1)} 
+            <span class="text-xl font-semibold">Competências</span><span class="text-color-secondary">
+                @if(escola.value?.includes('CEDUP') && serieAno.value?.includes('Ensino Técnico')) { (max. 3)} @else {
+                (max. 1)}
             </span>
             <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
             @if (!(serieAno.valid && disciplina.valid)) {
@@ -217,7 +219,8 @@
                 [listStyle]="{'max-height': '320px'}" emptyMessage="Selecione Série/Ano e Disciplina!"
                 (onChange)="onChangeHabilidade($event)">
                 <ng-template let-item pTemplate="item">
-                    <div>{{ (!item.Codigo?.includes('-') ? (item.Codigo ? item.Codigo + ' - ' :'') : '')  + item.Habilidade }}</div>
+                    <div>{{ (!item.Codigo?.includes('-') ? (item.Codigo ? item.Codigo + ' - ' :'') : '') +
+                        item.Habilidade }}</div>
                 </ng-template>
             </p-listbox>
             @if (habilidade.invalid && (habilidade.dirty || habilidade.touched)) {
@@ -297,7 +300,7 @@
         </div>
         }
         @if(!this.serieAno.value?.includes('Ensino Técnico') && (disciplina.value?.includes('Língua Portuguesa') ||
-        disciplina.value?.includes('Matemática'))){
+        disciplina.value?.includes('Matemática')) && escola.value !='CEJA'){
         <div class="col-12 p-2">
             <span class="text-xl font-semibold">Habilidades da Recomposição da Aprendizagem</span><span
                 class="text-color-secondary"> (max. 3)</span>
@@ -349,7 +352,7 @@
             }
         </div>
         @if(!this.serieAno.value?.includes('Ensino Técnico') && (disciplina.value?.includes('Língua Portuguesa') ||
-        disciplina.value?.includes('Matemática'))) {
+        disciplina.value?.includes('Matemática')) && escola.value != 'CEJA') {
         <div class="col-12 p-2">
             <span class="text-xl font-semibold">Objetos de Conhecimento da Recomposição</span>
             <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
@@ -370,7 +373,8 @@
             <div formArrayName="caminhoMetodologico" class="flex flex-column gap-3">
                 @for (ctrl of caminhoMetodologico.controls; track $index) {
                 <div class="w-full">
-                    <label class="block mb-1 font-medium">{{(escola.value == 'CEJA' ? 'Semana' : 'Aula')}} {{ $index + 1 }}</label>
+                    <label class="block mb-1 font-medium">{{(escola.value == 'CEJA' ? 'Semana' : 'Aula')}} {{ $index + 1
+                        }}</label>
                     <input type="text" pInputText class="w-full" [formControlName]="$index"
                         [placeholder]="'Digite o caminho metodológico da aula ' + ($index + 1)" />
 
@@ -381,6 +385,7 @@
                 }
             </div>
         </div>
+        @if(!this.escola.value?.includes('CEJA')) {
         @if(!this.serieAno.value?.includes('Ensino Técnico') && (disciplina.value?.includes('Língua Portuguesa') ||
         disciplina.value?.includes('Matemática'))) {
         <div class="col-12 p-2">
@@ -472,8 +477,32 @@
                 }
             </div>
         </div>
+        } @else {
         <div class="col-12 p-2">
-            <span class="text-xl font-semibold">Instrumentos de Avaliação</span><span class="text-color-secondary">
+            <span class="text-xl font-semibold">Tema Gerador:</span>
+            <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
+            <div class="w-full">
+                <textarea rows="5" cols="30" pInputTextarea formControlName="temaGerador" class="w-full"
+                    placeholder="Digite aqui o tema gerador"></textarea>
+            </div>
+            @if (temaGerador && temaGerador.invalid && (temaGerador.dirty || temaGerador.touched)) {
+            <small class="p-error">O campo é obrigatório</small>
+            }
+        </div>
+        <div class="col-12 p-2">
+            <span class="text-xl font-semibold">Questão Motriz:</span>
+            <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
+            <div class="w-full">
+                <textarea rows="5" cols="30" pInputTextarea formControlName="questaoMotriz" class="w-full" placeholder="Digite aqui o tema gerador"></textarea>
+            </div>
+            @if (questaoMotriz && questaoMotriz.invalid && (questaoMotriz.dirty || questaoMotriz.touched)) {
+            <small class="p-error">O campo é obrigatório</small>
+            }
+        </div>
+        }
+        <div class="col-12 p-2">
+            <span class="text-xl font-semibold">{{escola.value != 'CEJA'? 'Avaliação e Monitoramento': 'Instrumentos de
+                Avaliação'}}</span><span class="text-color-secondary">
                 (max. 2)</span>
             <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
 
