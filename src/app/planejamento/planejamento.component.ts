@@ -494,10 +494,6 @@ export class PlanejamentoComponent {
       this.serieAno.setValue(undefined);
       this.disciplina.setValue(undefined);
 
-      this.competencia.removeValidators([
-        Validators.required,
-        Validators.minLength(1),
-      ]);
       this.criteriosAvaliacao.removeValidators([
         Validators.required,
         Validators.minLength(1),
@@ -517,10 +513,6 @@ export class PlanejamentoComponent {
       );
       this.planejamentoForm.removeValidators(this.recursoValidator);
     } else {
-      this.competencia.addValidators([
-        Validators.required,
-        Validators.minLength(1),
-      ]);
       this.criteriosAvaliacao.addValidators([
         Validators.required,
         Validators.minLength(1),
@@ -529,7 +521,7 @@ export class PlanejamentoComponent {
       this.planejamentoForm.removeControl('areaCeja');
       this.planejamentoForm.removeControl('questaoMotriz');
       this.planejamentoForm.removeControl('temaGerador');
-      this.planejamentoForm.removeControl('areaCienciasHumanas'); 
+      this.planejamentoForm.removeControl('areaCienciasHumanas');
       this.planejamentoForm.removeControl('areaCienciasNatureza');
       this.planejamentoForm.removeControl('areaMatematica');
       this.planejamentoForm.removeControl('areaLinguagens');
@@ -962,6 +954,25 @@ export class PlanejamentoComponent {
         this.referencias = this.referencias.slice(0, 5);
       }
     }
+
+    if (this.escola.value == 'CEJA') {
+      if (
+        event.value &&
+        event.value.length > 1 &&
+        ((event.value[0].includes('Ensino Fundamental') &&
+          event.value[event.value.length - 1].includes('Ensino Médio')) ||
+          (event.value[0].includes('Ensino Médio') &&
+            event.value[event.value.length - 1].includes('Ensino Fundamental')))
+      ) {
+        event.value?.pop();
+        this.messageService.add({
+          severity: 'info',
+          detail:
+            'Não é permitido incluir Ensino Fundamental e Ensino Médio no mesmo plano de aula.',
+          summary: 'Aviso',
+        });
+      }
+    }
   }
 
   onChangeDisciplina(event: DropdownChangeEvent) {
@@ -1237,6 +1248,12 @@ export class PlanejamentoComponent {
               .some((s: string) => t.Ano.includes(s)) &&
             event.value.includes(t.Disciplina),
         );
+
+        this.competencias = CompetenciaUtil.competenciasAnosFinais;
+        this.competencias = this.competencias.filter((t) =>
+          event.value?.includes(t.Disciplina),
+        );
+        this.competencias = this.competencias;
       }
       if (
         this.serieAno.value &&
@@ -1245,6 +1262,11 @@ export class PlanejamentoComponent {
         this.habilidades = HabilidadeUtil.habilidadesEnsinoMedio.filter(
           (t) => t.Area == this.areaCeja?.value,
         );
+
+        this.competencias = this.competencias.filter((t) =>
+          event.value?.includes(t.Area),
+        );
+        this.competencias = this.competencias;
       }
     }
   }
@@ -1379,8 +1401,10 @@ export class PlanejamentoComponent {
   onChangeCompetenciaGeral() {
     if (this.competenciaGeral?.value != undefined) {
       this.competencias =
-        CompetenciaUtil.competenciaEspecificasTecnicoAgricola.filter(
-          (t) => this.competenciaGeral?.value?.map((t:any) => t.numero).includes(t.Numero),
+        CompetenciaUtil.competenciaEspecificasTecnicoAgricola.filter((t) =>
+          this.competenciaGeral?.value
+            ?.map((t: any) => t.numero)
+            .includes(t.Numero),
         );
     }
   }
@@ -1498,11 +1522,21 @@ export class PlanejamentoComponent {
   }
 
   onChangeAreaCeja(event: MultiSelectChangeEvent) {
+    if (this.serieAno.value == undefined || this.serieAno.value.length == 0) {
+      event.value.pop();
+      this.messageService.add({
+        severity: 'info',
+        detail: 'Selecione uma Série/Ano antes!',
+        summary: 'Aviso',
+      });
+      return;
+    }
+
     this.disciplina.setValue(undefined);
     this.disciplina.updateValueAndValidity();
     this.disciplinas = [];
     const selecionadas: string[] = event.value;
-    
+
     if (selecionadas.includes('Linguagens e suas Tecnologias')) {
       this.disciplinas.push(
         'Língua Portuguesa',
@@ -1535,7 +1569,12 @@ export class PlanejamentoComponent {
 
     // Ciências da Natureza
     if (selecionadas.includes('Ciências da Natureza e suas Tecnologias')) {
-      this.disciplinas.push('Biologia', 'Química', 'Física');
+      if (this.serieAno.value[0].includes('Ensino Médio')) {
+        this.disciplinas.push('Biologia', 'Química', 'Física');
+      } else {
+        this.disciplinas.push('Ciências');
+      }
+
       if (!this.planejamentoForm.contains('areaCienciasNatureza')) {
         this.planejamentoForm.addControl(
           'areaCienciasNatureza',
@@ -1548,12 +1587,17 @@ export class PlanejamentoComponent {
 
     // Ciências Humanas
     if (selecionadas.includes('Ciências Humanas e Sociais Aplicadas')) {
-      this.disciplinas.push(
-        'Geografia',
-        'Histórica',
-        'Filosofia',
-        'Sociologia',
-      );
+      if (this.serieAno.value[0].includes('Ensino Médio')) {
+        this.disciplinas.push(
+          'Geografia',
+          'Histórica',
+          'Filosofia',
+          'Sociologia',
+        );
+      } else {
+        this.disciplinas.push('Geografia', 'Histórica', 'Ensino Religioso');
+      }
+
       if (!this.planejamentoForm.contains('areaCienciasHumanas')) {
         this.planejamentoForm.addControl(
           'areaCienciasHumanas',
@@ -1561,7 +1605,7 @@ export class PlanejamentoComponent {
         );
       }
     } else {
-      this.planejamentoForm.removeControl('areaCienciasHumanas'); 
+      this.planejamentoForm.removeControl('areaCienciasHumanas');
     }
   }
 
@@ -1754,7 +1798,7 @@ export class PlanejamentoComponent {
           Array.isArray(dados.serieAno)
             ? juntarComE(dados.serieAno.map((t: any) => t.split(',')[0]))
             : (dados.serieAno?.split(',')[0] ?? ''),
-          (dados.escola != 'CEJA'? 'Número de Aulas': 'Número de semanas'),
+          dados.escola != 'CEJA' ? 'Número de Aulas' : 'Número de semanas',
           dados.quantidadeAulas,
           'Período',
           dados.data ?? '',
@@ -1774,20 +1818,22 @@ export class PlanejamentoComponent {
     if (isEnsinoTecnico && dados.competenciaGeral) {
       body.push([
         'Competência Geral',
-         dados.competenciaGeral?.map((t: any) => t.numero + ' - ' + t.competencia_geral)?.join('\n\n') ?? '',
+        dados.competenciaGeral
+          ?.map((t: any) => t.numero + ' - ' + t.competencia_geral)
+          ?.join('\n\n') ?? '',
       ]);
     }
 
-    if (dados.escola != 'CEJA') {
-      body.push([
-        'Competências       específicas da área',
-        dados.competencia
-          ?.map((t: any) => t.Numero + ' - ' + t.Competencia)
-          ?.join('\n\n') ?? '',
-      ]);
-    } else {
-      body.push(['Tema Gerador', dados.temaGerador ?? ''])
-      body.push(['Questão Motriz', dados.questaoMotriz ?? ''])
+    body.push([
+      'Competências       específicas da área',
+      dados.competencia
+        ?.map((t: any) => t.Numero + ' - ' + t.Competencia)
+        ?.join('\n\n') ?? '',
+    ]);
+
+    if (dados.escola == 'CEJA') {
+      body.push(['Tema Gerador', dados.temaGerador ?? '']);
+      body.push(['Questão Motriz', dados.questaoMotriz ?? '']);
     }
 
     if (
@@ -1894,12 +1940,25 @@ export class PlanejamentoComponent {
           ?.join('\n\n') ?? '',
       ]);
     }
-    
-    if(dados.escola == 'CEJA') {
-      const areas = (dados.areaLinguagens ? 'Linguagens e suas Tecnologias:\n'+ dados.areaLinguagens + '\n\n': '')
-        + (dados.areaMatematica ? 'Matemática e suas Tecnologias:\n'+ dados.areaMatematica + '\n\n': '')
-        + (dados.areaCienciasNatureza ? 'Ciências da Natureza e suas Tecnologias:\n'+ dados.areaCienciasNatureza + '\n\n': '')
-        + (dados.areaCienciasHumanas ? 'Ciências Humanas e Socias Aplicadas:\n'+ dados.areaCienciasHumanas + '\n\n': '');
+
+    if (dados.escola == 'CEJA') {
+      const areas =
+        (dados.areaLinguagens
+          ? 'Linguagens e suas Tecnologias:\n' + dados.areaLinguagens + '\n\n'
+          : '') +
+        (dados.areaMatematica
+          ? 'Matemática e suas Tecnologias:\n' + dados.areaMatematica + '\n\n'
+          : '') +
+        (dados.areaCienciasNatureza
+          ? 'Ciências da Natureza e suas Tecnologias:\n' +
+            dados.areaCienciasNatureza +
+            '\n\n'
+          : '') +
+        (dados.areaCienciasHumanas
+          ? 'Ciências Humanas e Socias Aplicadas:\n' +
+            dados.areaCienciasHumanas +
+            '\n\n'
+          : '');
       body.push(['Áreas do Conhecimento Contempladas', areas.trimEnd()]);
     } else {
       body.push(['Objetos de conhecimento', dados.objetoConhecimento ?? '']);
@@ -1923,7 +1982,8 @@ export class PlanejamentoComponent {
     if (
       !isEnsinoTecnico &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
-        this.disciplina.value?.includes('Matemática')) && dados.escola != 'CEJA'
+        this.disciplina.value?.includes('Matemática')) &&
+      dados.escola != 'CEJA'
     ) {
       body.push([
         'Caminho Metodológico da Recomposição',
@@ -1933,16 +1993,17 @@ export class PlanejamentoComponent {
     if (dados.outrosRecursos?.length > 0) {
       dados.recurso.push(dados.outrosRecursos);
     }
-    
-    if (dados.escola != 'CEJA'){
+
+    if (dados.escola != 'CEJA') {
       body.push([
         'Recursos Pedagógicos',
         juntarComE(dados.recurso?.map((t: any) => t)) ?? '',
       ]);
-  
+
       body.push([
         'Critérios de Avaliação',
-        dados.criteriosAvaliacao?.map((t: any) => t.criterio)?.join('\n\n') ?? '',
+        dados.criteriosAvaliacao?.map((t: any) => t.criterio)?.join('\n\n') ??
+          '',
       ]);
     }
 

@@ -132,7 +132,6 @@
         </div>
         }
         @if (exibirTodosOsCampos) {
-        @if (this.escola.value != 'CEJA'){
         @if (this.serieAno.value?.includes('Ensino Técnico')){
         <div class="col-12 p-2">
             <span class="text-xl font-semibold">Competências Gerais</span><span class="text-color-secondary"> (max.
@@ -179,7 +178,7 @@
             }
         </div>
         @if (!this.serieAno.value?.includes('Ensino Técnico') && (this.disciplina.value?.includes('Língua Portuguesa')
-        || this.disciplina.value?.includes('Matemática'))){
+        || this.disciplina.value?.includes('Matemática')) && escola.value != 'CEJA'){
         <div class="col-12 p-2">
             <span class="text-xl font-semibold">Competências da Recomposição da Aprendizagem</span><span
                 class="text-color-secondary"> (max. 1)</span>
@@ -200,7 +199,6 @@
             }
             }
         </div>
-        }
         }
         <div class="col-12 p-2">
             @if (this.serieAno.value?.includes('Ensino Médio') && this.disciplina.value?.includes('Língua Portuguesa')){
@@ -499,40 +497,38 @@
             <small class="p-error">O campo é obrigatório</small>
             }
         </div>
-        @if (areaLinguagens) {
-            <div class="col-12 p-2">
-                <span class="text-xl font-semibold">Áreas do Conhecimento Contempladas:</span>
-                <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
-                <div *ngIf="areaLinguagens" class="w-full">
-                    <label class="block mb-1 font-medium">Linguagens e suas Tecnologias</label>
-                    <textarea rows="5" cols="30" pInputTextarea formControlName="areaLinguagens" class="w-full" placeholder="Digite aqui o que será desenvolvido dessa área dentro do tema gerador"></textarea>
-                    @if (areaLinguagens && areaLinguagens.invalid && (areaLinguagens.dirty || areaLinguagens.touched)) {
-                    <small class="p-error">O campo é obrigatório</small>
-                    }
-                </div>
-                <div *ngIf="areaMatematica" class="w-full">
-                    <label class="block mb-1 font-medium">Matemática e suas Tecnologias</label>
-                    <textarea rows="5" cols="30" pInputTextarea formControlName="areaMatematica" class="w-full" placeholder="Digite aqui o que será desenvolvido dessa área dentro do tema gerador"></textarea>
-                    @if (areaMatematica && areaMatematica.invalid && (areaMatematica.dirty || areaMatematica.touched)) {
-                    <small class="p-error">O campo é obrigatório</small>
-                    }
-                </div>
-                <div *ngIf="areaCienciasNatureza" class="w-full">
-                    <label class="block mb-1 font-medium">Linguagens e suas Tecnologias</label>
-                    <textarea rows="5" cols="30" pInputTextarea formControlName="areaCienciasNatureza" class="w-full" placeholder="Digite aqui o que será desenvolvido dessa área dentro do tema gerador"></textarea>
-                    @if (areaCienciasNatureza && areaCienciasNatureza.invalid && (areaCienciasNatureza.dirty || areaCienciasNatureza.touched)) {
-                    <small class="p-error">O campo é obrigatório</small>
-                    }
-                </div>
-                <div *ngIf="areaCienciasHumanas" class="w-full">
-                    <label class="block mb-1 font-medium">Ciências Humanas e Sociais Aplicadas</label>
-                    <textarea rows="5" cols="30" pInputTextarea formControlName="areaCienciasHumanas" class="w-full" placeholder="Digite aqui o que será desenvolvido dessa área dentro do tema gerador"></textarea>
-                    @if (areaCienciasHumanas && areaCienciasHumanas.invalid && (areaCienciasHumanas.dirty || areaCienciasHumanas.touched)) {
-                    <small class="p-error">O campo é obrigatório</small>
-                    }
-                </div>
+        <div class="col-12 p-2">
+            <span class="text-xl font-semibold">Áreas do Conhecimento Contempladas:</span>
+            <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
+            <div *ngIf="areaLinguagens" class="w-full">
+                <label class="block mb-1 font-medium">Linguagens e suas Tecnologias</label>
+                <textarea rows="5" cols="30" pInputTextarea formControlName="areaLinguagens" class="w-full" placeholder="Digite aqui o que será desenvolvido dessa área dentro do tema gerador"></textarea>
+                @if (areaLinguagens && areaLinguagens.invalid && (areaLinguagens.dirty || areaLinguagens.touched)) {
+                <small class="p-error">O campo é obrigatório</small>
+                }
             </div>
-        }
+            <div *ngIf="areaMatematica" class="w-full">
+                <label class="block mb-1 font-medium">Matemática e suas Tecnologias</label>
+                <textarea rows="5" cols="30" pInputTextarea formControlName="areaMatematica" class="w-full" placeholder="Digite aqui o que será desenvolvido dessa área dentro do tema gerador"></textarea>
+                @if (areaMatematica && areaMatematica.invalid && (areaMatematica.dirty || areaMatematica.touched)) {
+                <small class="p-error">O campo é obrigatório</small>
+                }
+            </div>
+            <div *ngIf="areaCienciasNatureza" class="w-full">
+                <label class="block mb-1 font-medium">Linguagens e suas Tecnologias</label>
+                <textarea rows="5" cols="30" pInputTextarea formControlName="areaCienciasNatureza" class="w-full" placeholder="Digite aqui o que será desenvolvido dessa área dentro do tema gerador"></textarea>
+                @if (areaCienciasNatureza && areaCienciasNatureza.invalid && (areaCienciasNatureza.dirty || areaCienciasNatureza.touched)) {
+                <small class="p-error">O campo é obrigatório</small>
+                }
+            </div>
+            <div *ngIf="areaCienciasHumanas" class="w-full">
+                <label class="block mb-1 font-medium">Ciências Humanas e Sociais Aplicadas</label>
+                <textarea rows="5" cols="30" pInputTextarea formControlName="areaCienciasHumanas" class="w-full" placeholder="Digite aqui o que será desenvolvido dessa área dentro do tema gerador"></textarea>
+                @if (areaCienciasHumanas && areaCienciasHumanas.invalid && (areaCienciasHumanas.dirty || areaCienciasHumanas.touched)) {
+                <small class="p-error">O campo é obrigatório</small>
+                }
+            </div>
+        </div>
         }
         <div class="col-12 p-2">
             <span class="text-xl font-semibold">{{escola.value != 'CEJA'? 'Avaliação e Monitoramento': 'Instrumentos de Avaliação'}}</span><span class="text-color-secondary">
