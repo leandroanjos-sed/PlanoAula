@@ -351,7 +351,7 @@
         </div>
         }
         <div class="col-12 p-2">
-            @if (!this.serieAno.value?.includes('Ensino Técnico') && (this.disciplina.value?.includes('Língua Portuguesa')) || this.disciplina.value?.includes('Matemática')) {
+            @if (!this.serieAno.value?.includes('Ensino Técnico') && (this.disciplina.value?.includes('Língua Portuguesa') || this.disciplina.value?.includes('Matemática'))) {
                 <span class="text-xl font-semibold">Caminho Metodológico e Caminho Metodológico da Recomposição da Aprendizagem</span>
             } @else {
                 <span class="text-xl font-semibold">Caminho Metodológico</span>
