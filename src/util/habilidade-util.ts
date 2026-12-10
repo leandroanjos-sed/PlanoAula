@@ -1487,6 +1487,7 @@ export class HabilidadeUtil {
   public static habilidadesAnosFinais = [
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA01',
       Habilidade:
@@ -1494,6 +1495,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA02',
       Habilidade:
@@ -1501,6 +1503,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA03',
       Habilidade:
@@ -1508,6 +1511,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA04',
       Habilidade:
@@ -1515,6 +1519,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA05',
       Habilidade:
@@ -1522,6 +1527,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA06',
       Habilidade:
@@ -1529,6 +1535,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA07',
       Habilidade:
@@ -1536,6 +1543,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA08',
       Habilidade:
@@ -1543,6 +1551,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA09',
       Habilidade:
@@ -1550,6 +1559,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA10',
       Habilidade:
@@ -1557,6 +1567,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA11',
       Habilidade:
@@ -1564,6 +1575,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA12',
       Habilidade:
@@ -1571,6 +1583,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA13',
       Habilidade:
@@ -1578,6 +1591,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA14',
       Habilidade:
@@ -1585,6 +1599,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA15',
       Habilidade:
@@ -1592,6 +1607,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA16',
       Habilidade:
@@ -1599,6 +1615,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA17',
       Habilidade:
@@ -1606,6 +1623,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA18',
       Habilidade:
@@ -1613,6 +1631,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA19',
       Habilidade:
@@ -1620,6 +1639,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA20',
       Habilidade:
@@ -1627,6 +1647,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA21',
       Habilidade:
@@ -1634,6 +1655,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA22',
       Habilidade:
@@ -1641,6 +1663,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA23',
       Habilidade:
@@ -1648,6 +1671,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA24',
       Habilidade:
@@ -1655,6 +1679,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA25',
       Habilidade:
@@ -1662,6 +1687,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA26',
       Habilidade:
@@ -1669,6 +1695,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA27',
       Habilidade:
@@ -1676,6 +1703,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA28',
       Habilidade:
@@ -1683,6 +1711,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA29',
       Habilidade:
@@ -1690,6 +1719,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA30',
       Habilidade:
@@ -1697,6 +1727,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA31',
       Habilidade:
@@ -1704,6 +1735,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA32',
       Habilidade:
@@ -1711,6 +1743,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA33',
       Habilidade:
@@ -1718,6 +1751,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06MA34',
       Habilidade:
@@ -1725,6 +1759,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA01',
       Habilidade:
@@ -1732,6 +1767,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA02',
       Habilidade:
@@ -1739,6 +1775,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA03',
       Habilidade:
@@ -1746,6 +1783,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA04',
       Habilidade:
@@ -1753,6 +1791,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA05',
       Habilidade:
@@ -1760,6 +1799,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA06',
       Habilidade:
@@ -1767,6 +1807,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA07',
       Habilidade:
@@ -1774,6 +1815,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA08',
       Habilidade:
@@ -1781,6 +1823,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA09',
       Habilidade:
@@ -1788,6 +1831,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA10',
       Habilidade:
@@ -1795,6 +1839,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA11',
       Habilidade:
@@ -1802,6 +1847,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA12',
       Habilidade:
@@ -1809,6 +1855,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA13',
       Habilidade:
@@ -1816,6 +1863,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA14',
       Habilidade:
@@ -1823,6 +1871,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA15',
       Habilidade:
@@ -1830,6 +1879,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA16',
       Habilidade:
@@ -1837,6 +1887,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA17',
       Habilidade:
@@ -1844,6 +1895,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA18',
       Habilidade:
@@ -1851,6 +1903,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA19',
       Habilidade:
@@ -1858,6 +1911,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA20',
       Habilidade:
@@ -1865,6 +1919,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA21',
       Habilidade:
@@ -1872,6 +1927,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA22',
       Habilidade:
@@ -1879,6 +1935,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA23',
       Habilidade:
@@ -1886,6 +1943,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA24',
       Habilidade:
@@ -1893,6 +1951,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA25',
       Habilidade:
@@ -1900,6 +1959,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA26',
       Habilidade:
@@ -1907,6 +1967,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA27',
       Habilidade:
@@ -1914,6 +1975,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA28',
       Habilidade:
@@ -1921,6 +1983,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA29',
       Habilidade:
@@ -1928,6 +1991,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA30',
       Habilidade:
@@ -1935,6 +1999,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA31',
       Habilidade:
@@ -1942,6 +2007,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA32',
       Habilidade:
@@ -1949,6 +2015,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA33',
       Habilidade:
@@ -1956,6 +2023,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA34',
       Habilidade:
@@ -1963,6 +2031,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA35',
       Habilidade:
@@ -1970,6 +2039,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA36',
       Habilidade:
@@ -1977,6 +2047,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07MA37',
       Habilidade:
@@ -1984,6 +2055,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA01',
       Habilidade:
@@ -1991,6 +2063,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA02',
       Habilidade:
@@ -1998,6 +2071,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA03',
       Habilidade:
@@ -2005,6 +2079,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA04',
       Habilidade:
@@ -2012,6 +2087,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA05',
       Habilidade:
@@ -2019,6 +2095,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA06',
       Habilidade:
@@ -2026,6 +2103,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA07',
       Habilidade:
@@ -2033,6 +2111,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA08',
       Habilidade:
@@ -2040,6 +2119,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA09',
       Habilidade:
@@ -2047,6 +2127,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA10',
       Habilidade:
@@ -2054,6 +2135,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA11',
       Habilidade:
@@ -2061,6 +2143,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA12',
       Habilidade:
@@ -2068,6 +2151,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA13',
       Habilidade:
@@ -2075,6 +2159,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA14',
       Habilidade:
@@ -2082,6 +2167,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA15',
       Habilidade:
@@ -2089,6 +2175,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA16',
       Habilidade:
@@ -2096,6 +2183,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA17',
       Habilidade:
@@ -2103,6 +2191,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA18',
       Habilidade:
@@ -2110,6 +2199,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA19',
       Habilidade:
@@ -2117,6 +2207,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA20',
       Habilidade:
@@ -2124,6 +2215,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA21',
       Habilidade:
@@ -2131,6 +2223,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA22',
       Habilidade:
@@ -2138,6 +2231,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA23',
       Habilidade:
@@ -2145,6 +2239,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA24',
       Habilidade:
@@ -2152,6 +2247,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA25',
       Habilidade:
@@ -2159,6 +2255,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA26',
       Habilidade:
@@ -2166,6 +2263,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08MA27',
       Habilidade:
@@ -2173,6 +2271,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA01',
       Habilidade:
@@ -2180,6 +2279,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA02',
       Habilidade:
@@ -2187,6 +2287,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA03',
       Habilidade:
@@ -2194,6 +2295,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA04',
       Habilidade:
@@ -2201,6 +2303,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA05',
       Habilidade:
@@ -2208,6 +2311,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA06',
       Habilidade:
@@ -2215,6 +2319,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA07',
       Habilidade:
@@ -2222,6 +2327,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA08',
       Habilidade:
@@ -2229,6 +2335,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA09',
       Habilidade:
@@ -2236,6 +2343,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA10',
       Habilidade:
@@ -2243,6 +2351,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA11',
       Habilidade:
@@ -2250,6 +2359,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA12',
       Habilidade:
@@ -2257,6 +2367,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA13',
       Habilidade:
@@ -2264,6 +2375,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA14',
       Habilidade:
@@ -2271,6 +2383,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA15',
       Habilidade:
@@ -2278,6 +2391,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA16',
       Habilidade:
@@ -2285,6 +2399,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA17',
       Habilidade:
@@ -2292,6 +2407,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA18',
       Habilidade:
@@ -2299,6 +2415,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA19',
       Habilidade:
@@ -2306,6 +2423,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA20',
       Habilidade:
@@ -2313,6 +2431,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA21',
       Habilidade:
@@ -2320,6 +2439,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA22',
       Habilidade:
@@ -2327,6 +2447,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Matemática',
+      Area: 'Matemática e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09MA23',
       Habilidade:
@@ -2334,6 +2455,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI01',
       Habilidade:
@@ -2341,6 +2463,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI02',
       Habilidade:
@@ -2348,6 +2471,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI03',
       Habilidade:
@@ -2355,6 +2479,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI04',
       Habilidade:
@@ -2362,6 +2487,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI05',
       Habilidade:
@@ -2369,6 +2495,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI06',
       Habilidade:
@@ -2376,6 +2503,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI07',
       Habilidade:
@@ -2383,6 +2511,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI08',
       Habilidade:
@@ -2390,6 +2519,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI09',
       Habilidade:
@@ -2397,6 +2527,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI10',
       Habilidade:
@@ -2404,6 +2535,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI11',
       Habilidade:
@@ -2411,6 +2543,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI12',
       Habilidade:
@@ -2418,6 +2551,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI13',
       Habilidade:
@@ -2425,6 +2559,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI14',
       Habilidade:
@@ -2432,6 +2567,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI15',
       Habilidade:
@@ -2439,6 +2575,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI16',
       Habilidade:
@@ -2446,6 +2583,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI17',
       Habilidade:
@@ -2453,6 +2591,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI18',
       Habilidade:
@@ -2460,6 +2599,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06HI19',
       Habilidade:
@@ -2467,6 +2607,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI01',
       Habilidade:
@@ -2474,6 +2615,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI02',
       Habilidade:
@@ -2481,6 +2623,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI03',
       Habilidade:
@@ -2488,6 +2631,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI04',
       Habilidade:
@@ -2495,6 +2639,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI05',
       Habilidade:
@@ -2502,6 +2647,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI06',
       Habilidade:
@@ -2509,6 +2655,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI07',
       Habilidade:
@@ -2516,6 +2663,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI08',
       Habilidade:
@@ -2523,6 +2671,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI09',
       Habilidade:
@@ -2530,6 +2679,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI10',
       Habilidade:
@@ -2537,6 +2687,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI11',
       Habilidade:
@@ -2544,6 +2695,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI12',
       Habilidade:
@@ -2551,6 +2703,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI13',
       Habilidade:
@@ -2558,6 +2711,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI14',
       Habilidade:
@@ -2565,6 +2719,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI15',
       Habilidade:
@@ -2572,6 +2727,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI16',
       Habilidade:
@@ -2579,12 +2735,14 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07HI17',
       Habilidade: 'Discutir a passagem do mercantilismo para o capitalismo.',
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI01',
       Habilidade:
@@ -2592,6 +2750,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI02',
       Habilidade:
@@ -2599,6 +2758,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI03',
       Habilidade:
@@ -2606,6 +2766,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI04',
       Habilidade:
@@ -2613,6 +2774,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI05',
       Habilidade:
@@ -2620,6 +2782,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI06',
       Habilidade:
@@ -2627,6 +2790,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI07',
       Habilidade:
@@ -2634,6 +2798,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI08',
       Habilidade:
@@ -2641,6 +2806,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI09',
       Habilidade:
@@ -2648,6 +2814,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI10',
       Habilidade:
@@ -2655,6 +2822,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI11',
       Habilidade:
@@ -2662,6 +2830,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI12',
       Habilidade:
@@ -2669,6 +2838,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI13',
       Habilidade:
@@ -2676,6 +2846,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI14',
       Habilidade:
@@ -2683,6 +2854,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI15',
       Habilidade:
@@ -2690,6 +2862,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI16',
       Habilidade:
@@ -2697,6 +2870,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI17',
       Habilidade:
@@ -2704,6 +2878,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI18',
       Habilidade:
@@ -2711,6 +2886,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI19',
       Habilidade:
@@ -2718,6 +2894,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI20',
       Habilidade:
@@ -2725,6 +2902,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI21',
       Habilidade:
@@ -2732,6 +2910,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI22',
       Habilidade:
@@ -2739,6 +2918,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI23',
       Habilidade:
@@ -2746,6 +2926,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI24',
       Habilidade:
@@ -2753,6 +2934,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI25',
       Habilidade:
@@ -2760,6 +2942,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI26',
       Habilidade:
@@ -2767,6 +2950,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08HI27',
       Habilidade:
@@ -2774,6 +2958,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI01',
       Habilidade:
@@ -2781,6 +2966,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI02',
       Habilidade:
@@ -2788,6 +2974,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI03',
       Habilidade:
@@ -2795,6 +2982,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI04',
       Habilidade:
@@ -2802,6 +2990,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI05',
       Habilidade:
@@ -2809,6 +2998,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI06',
       Habilidade:
@@ -2816,6 +3006,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI07',
       Habilidade:
@@ -2823,6 +3014,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI08',
       Habilidade:
@@ -2830,6 +3022,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI09',
       Habilidade:
@@ -2837,6 +3030,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI10',
       Habilidade:
@@ -2844,6 +3038,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI11',
       Habilidade:
@@ -2851,6 +3046,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI12',
       Habilidade:
@@ -2858,6 +3054,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI13',
       Habilidade:
@@ -2865,6 +3062,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI14',
       Habilidade:
@@ -2872,6 +3070,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI15',
       Habilidade:
@@ -2879,6 +3078,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI16',
       Habilidade:
@@ -2886,6 +3086,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI17',
       Habilidade:
@@ -2893,6 +3094,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI18',
       Habilidade:
@@ -2900,6 +3102,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI19',
       Habilidade:
@@ -2907,6 +3110,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI20',
       Habilidade:
@@ -2914,6 +3118,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI21',
       Habilidade:
@@ -2921,6 +3126,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI22',
       Habilidade:
@@ -2928,6 +3134,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI23',
       Habilidade:
@@ -2935,6 +3142,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI24',
       Habilidade:
@@ -2942,6 +3150,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI25',
       Habilidade:
@@ -2949,6 +3158,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI26',
       Habilidade:
@@ -2956,6 +3166,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI27',
       Habilidade:
@@ -2963,6 +3174,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI28',
       Habilidade:
@@ -2970,6 +3182,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI30',
       Habilidade:
@@ -2977,6 +3190,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI31',
       Habilidade:
@@ -2984,6 +3198,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI32',
       Habilidade:
@@ -2991,6 +3206,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI33',
       Habilidade:
@@ -2998,6 +3214,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI34',
       Habilidade:
@@ -3005,6 +3222,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI35',
       Habilidade:
@@ -3012,6 +3230,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'História',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09HI36',
       Habilidade:
@@ -3019,6 +3238,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE01',
       Habilidade:
@@ -3026,6 +3246,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE02',
       Habilidade:
@@ -3033,6 +3254,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE03',
       Habilidade:
@@ -3040,6 +3262,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE04',
       Habilidade:
@@ -3047,6 +3270,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE05',
       Habilidade:
@@ -3054,6 +3278,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE06',
       Habilidade:
@@ -3061,6 +3286,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE07',
       Habilidade:
@@ -3068,6 +3294,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE08',
       Habilidade:
@@ -3075,6 +3302,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE09',
       Habilidade:
@@ -3082,6 +3310,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE10',
       Habilidade:
@@ -3089,6 +3318,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE11',
       Habilidade:
@@ -3096,6 +3326,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE12',
       Habilidade:
@@ -3103,6 +3334,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06GE13',
       Habilidade:
@@ -3110,6 +3342,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE01',
       Habilidade:
@@ -3117,6 +3350,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE02',
       Habilidade:
@@ -3124,6 +3358,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE03',
       Habilidade:
@@ -3131,6 +3366,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE04',
       Habilidade:
@@ -3138,6 +3374,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE05',
       Habilidade:
@@ -3145,6 +3382,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE06',
       Habilidade:
@@ -3152,6 +3390,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE07',
       Habilidade:
@@ -3159,6 +3398,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE08',
       Habilidade:
@@ -3166,6 +3406,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE09',
       Habilidade:
@@ -3173,6 +3414,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE10',
       Habilidade:
@@ -3180,6 +3422,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE11',
       Habilidade:
@@ -3187,6 +3430,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07GE12',
       Habilidade:
@@ -3194,6 +3438,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE01',
       Habilidade:
@@ -3201,6 +3446,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE02',
       Habilidade:
@@ -3208,6 +3454,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE03',
       Habilidade:
@@ -3215,6 +3462,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE04',
       Habilidade:
@@ -3222,6 +3470,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE05',
       Habilidade:
@@ -3229,6 +3478,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE06',
       Habilidade:
@@ -3236,6 +3486,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE07',
       Habilidade:
@@ -3243,6 +3494,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE08',
       Habilidade:
@@ -3250,6 +3502,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE09',
       Habilidade:
@@ -3257,6 +3510,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE10',
       Habilidade:
@@ -3264,6 +3518,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE11',
       Habilidade:
@@ -3271,6 +3526,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE12',
       Habilidade:
@@ -3278,6 +3534,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE13',
       Habilidade:
@@ -3285,6 +3542,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE14',
       Habilidade:
@@ -3292,6 +3550,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE15',
       Habilidade:
@@ -3299,6 +3558,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE16',
       Habilidade:
@@ -3306,6 +3566,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE17',
       Habilidade:
@@ -3313,6 +3574,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE18',
       Habilidade:
@@ -3320,6 +3582,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE19',
       Habilidade:
@@ -3327,6 +3590,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE20',
       Habilidade:
@@ -3334,6 +3598,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE21',
       Habilidade:
@@ -3341,6 +3606,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE22',
       Habilidade:
@@ -3348,6 +3614,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE23',
       Habilidade:
@@ -3355,6 +3622,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08GE24',
       Habilidade:
@@ -3362,6 +3630,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE01',
       Habilidade:
@@ -3369,6 +3638,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE02',
       Habilidade:
@@ -3376,6 +3646,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE03',
       Habilidade:
@@ -3383,6 +3654,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE04',
       Habilidade:
@@ -3390,6 +3662,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE05',
       Habilidade:
@@ -3397,6 +3670,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE06',
       Habilidade:
@@ -3404,6 +3678,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE07',
       Habilidade:
@@ -3411,6 +3686,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE08',
       Habilidade:
@@ -3418,6 +3694,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE09',
       Habilidade:
@@ -3425,6 +3702,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE10',
       Habilidade:
@@ -3432,6 +3710,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE11',
       Habilidade:
@@ -3439,6 +3718,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE12',
       Habilidade:
@@ -3446,6 +3726,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE13',
       Habilidade:
@@ -3453,6 +3734,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE14',
       Habilidade:
@@ -3460,6 +3742,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE15',
       Habilidade:
@@ -3467,6 +3750,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE16',
       Habilidade:
@@ -3474,6 +3758,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE17',
       Habilidade:
@@ -3481,6 +3766,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Geografia',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09GE18',
       Habilidade:
@@ -3488,6 +3774,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI01',
       Habilidade:
@@ -3495,6 +3782,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI02',
       Habilidade:
@@ -3502,6 +3790,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI03',
       Habilidade:
@@ -3509,6 +3798,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI04',
       Habilidade:
@@ -3516,6 +3806,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI05',
       Habilidade:
@@ -3523,6 +3814,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI06',
       Habilidade:
@@ -3530,6 +3822,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI07',
       Habilidade:
@@ -3537,6 +3830,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI08',
       Habilidade:
@@ -3544,6 +3838,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI09',
       Habilidade:
@@ -3551,6 +3846,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI10',
       Habilidade:
@@ -3558,6 +3854,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI11',
       Habilidade:
@@ -3565,6 +3862,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI12',
       Habilidade:
@@ -3572,6 +3870,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI13',
       Habilidade:
@@ -3579,6 +3878,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06CI14',
       Habilidade:
@@ -3586,6 +3886,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI01',
       Habilidade:
@@ -3593,6 +3894,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI02',
       Habilidade:
@@ -3600,6 +3902,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI03',
       Habilidade:
@@ -3607,6 +3910,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI04',
       Habilidade:
@@ -3614,6 +3918,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI05',
       Habilidade:
@@ -3621,6 +3926,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI06',
       Habilidade:
@@ -3628,6 +3934,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI07',
       Habilidade:
@@ -3635,6 +3942,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI08',
       Habilidade:
@@ -3642,6 +3950,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI09',
       Habilidade:
@@ -3649,6 +3958,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI10',
       Habilidade:
@@ -3656,6 +3966,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI11',
       Habilidade:
@@ -3663,6 +3974,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI12',
       Habilidade:
@@ -3670,6 +3982,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI13',
       Habilidade:
@@ -3677,6 +3990,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI14',
       Habilidade:
@@ -3684,6 +3998,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI15',
       Habilidade:
@@ -3691,6 +4006,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07CI16',
       Habilidade:
@@ -3698,6 +4014,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI01',
       Habilidade:
@@ -3705,6 +4022,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI02',
       Habilidade:
@@ -3712,6 +4030,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI03',
       Habilidade:
@@ -3719,6 +4038,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI04',
       Habilidade:
@@ -3726,6 +4046,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI05',
       Habilidade:
@@ -3733,6 +4054,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI06',
       Habilidade:
@@ -3740,6 +4062,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI07',
       Habilidade:
@@ -3747,6 +4070,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI08',
       Habilidade:
@@ -3754,6 +4078,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI09',
       Habilidade:
@@ -3761,6 +4086,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI10',
       Habilidade:
@@ -3768,6 +4094,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI11',
       Habilidade:
@@ -3775,6 +4102,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI12',
       Habilidade:
@@ -3782,6 +4110,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI13',
       Habilidade:
@@ -3789,6 +4118,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI14',
       Habilidade:
@@ -3796,6 +4126,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI15',
       Habilidade:
@@ -3803,6 +4134,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI16',
       Habilidade:
@@ -3810,6 +4142,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08CI17',
       Habilidade:
@@ -3817,6 +4150,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI01',
       Habilidade:
@@ -3824,6 +4158,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI02',
       Habilidade:
@@ -3831,6 +4166,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI03',
       Habilidade:
@@ -3838,6 +4174,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI04',
       Habilidade:
@@ -3845,6 +4182,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI05',
       Habilidade:
@@ -3852,6 +4190,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI06',
       Habilidade:
@@ -3859,6 +4198,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI07',
       Habilidade:
@@ -3866,6 +4206,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI08',
       Habilidade:
@@ -3873,6 +4214,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI09',
       Habilidade:
@@ -3880,6 +4222,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI10',
       Habilidade:
@@ -3887,6 +4230,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI11',
       Habilidade:
@@ -3894,6 +4238,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI12',
       Habilidade:
@@ -3901,6 +4246,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI13',
       Habilidade:
@@ -3908,6 +4254,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI14',
       Habilidade:
@@ -3915,6 +4262,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI15',
       Habilidade:
@@ -3922,6 +4270,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ciências',
+      Area: 'Ciências da Natureza e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09CI16',
       Habilidade:
@@ -3929,6 +4278,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP01',
       Habilidade:
@@ -3936,6 +4286,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP02',
       Habilidade:
@@ -3943,6 +4294,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP03',
       Habilidade:
@@ -3950,6 +4302,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP04',
       Habilidade:
@@ -3957,6 +4310,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP05',
       Habilidade:
@@ -3964,6 +4318,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP06',
       Habilidade:
@@ -3971,6 +4326,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP07',
       Habilidade:
@@ -3978,6 +4334,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP08',
       Habilidade:
@@ -3985,6 +4342,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP09',
       Habilidade:
@@ -3992,6 +4350,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP10',
       Habilidade:
@@ -3999,6 +4358,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP11',
       Habilidade:
@@ -4006,6 +4366,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP12',
       Habilidade:
@@ -4013,6 +4374,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP13',
       Habilidade:
@@ -4020,6 +4382,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP14',
       Habilidade:
@@ -4027,6 +4390,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP15',
       Habilidade:
@@ -4034,6 +4398,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP16',
       Habilidade:
@@ -4041,6 +4406,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP17',
       Habilidade:
@@ -4048,6 +4414,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP18',
       Habilidade:
@@ -4055,6 +4422,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP19',
       Habilidade:
@@ -4062,6 +4430,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP20',
       Habilidade:
@@ -4069,6 +4438,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP21',
       Habilidade:
@@ -4076,6 +4446,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP22',
       Habilidade:
@@ -4083,6 +4454,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP23',
       Habilidade:
@@ -4090,6 +4462,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP24',
       Habilidade:
@@ -4097,6 +4470,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP25',
       Habilidade:
@@ -4104,6 +4478,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP26',
       Habilidade:
@@ -4111,6 +4486,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP27',
       Habilidade:
@@ -4118,6 +4494,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP28',
       Habilidade:
@@ -4125,6 +4502,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP29',
       Habilidade:
@@ -4132,6 +4510,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP30',
       Habilidade:
@@ -4139,6 +4518,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP31',
       Habilidade:
@@ -4146,6 +4526,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP35',
       Habilidade:
@@ -4153,6 +4534,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP36',
       Habilidade:
@@ -4160,6 +4542,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP37',
       Habilidade:
@@ -4167,6 +4550,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67LP38',
       Habilidade:
@@ -4174,6 +4558,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP01',
       Habilidade:
@@ -4181,6 +4566,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP02',
       Habilidade:
@@ -4188,6 +4574,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP03',
       Habilidade:
@@ -4195,6 +4582,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP04',
       Habilidade:
@@ -4202,6 +4590,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP05',
       Habilidade:
@@ -4209,6 +4598,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP06',
       Habilidade:
@@ -4216,6 +4606,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP07',
       Habilidade:
@@ -4223,6 +4614,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP08',
       Habilidade:
@@ -4230,6 +4622,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP09',
       Habilidade:
@@ -4237,6 +4630,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP10',
       Habilidade:
@@ -4244,6 +4638,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP11',
       Habilidade:
@@ -4251,6 +4646,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP12',
       Habilidade:
@@ -4258,6 +4654,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP13',
       Habilidade:
@@ -4265,6 +4662,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP14',
       Habilidade:
@@ -4272,6 +4670,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP15',
       Habilidade:
@@ -4279,6 +4678,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP16',
       Habilidade:
@@ -4286,6 +4686,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP17',
       Habilidade:
@@ -4293,6 +4694,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP18',
       Habilidade:
@@ -4300,6 +4702,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP19',
       Habilidade:
@@ -4307,6 +4710,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP20',
       Habilidade:
@@ -4314,6 +4718,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP21',
       Habilidade:
@@ -4321,6 +4726,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP22',
       Habilidade:
@@ -4328,6 +4734,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP23',
       Habilidade:
@@ -4335,6 +4742,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP24',
       Habilidade:
@@ -4342,6 +4750,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP25',
       Habilidade:
@@ -4349,6 +4758,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP26',
       Habilidade:
@@ -4356,6 +4766,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP27',
       Habilidade:
@@ -4363,6 +4774,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP28',
       Habilidade:
@@ -4370,6 +4782,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP29',
       Habilidade:
@@ -4377,6 +4790,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP30',
       Habilidade:
@@ -4384,6 +4798,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP31',
       Habilidade:
@@ -4391,6 +4806,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP32',
       Habilidade:
@@ -4398,6 +4814,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP33',
       Habilidade:
@@ -4405,6 +4822,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP34',
       Habilidade:
@@ -4412,6 +4830,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP35',
       Habilidade:
@@ -4419,6 +4838,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP36',
       Habilidade:
@@ -4426,6 +4846,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Portuguesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89LP37',
       Habilidade:
@@ -4433,6 +4854,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF01',
       Habilidade:
@@ -4440,6 +4862,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF02',
       Habilidade:
@@ -4447,6 +4870,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF03',
       Habilidade:
@@ -4454,6 +4878,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF04',
       Habilidade:
@@ -4461,6 +4886,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF05',
       Habilidade:
@@ -4468,6 +4894,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF06',
       Habilidade:
@@ -4475,6 +4902,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF07',
       Habilidade:
@@ -4482,6 +4910,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF08',
       Habilidade:
@@ -4489,6 +4918,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF09',
       Habilidade:
@@ -4496,6 +4926,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF10',
       Habilidade:
@@ -4503,6 +4934,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF11',
       Habilidade:
@@ -4510,6 +4942,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF12',
       Habilidade:
@@ -4517,6 +4950,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF13',
       Habilidade:
@@ -4524,6 +4958,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF14',
       Habilidade:
@@ -4531,6 +4966,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF15',
       Habilidade:
@@ -4538,6 +4974,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF16',
       Habilidade:
@@ -4545,6 +4982,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF17',
       Habilidade:
@@ -4552,6 +4990,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF18',
       Habilidade:
@@ -4559,6 +4998,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF19',
       Habilidade:
@@ -4566,6 +5006,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF20',
       Habilidade:
@@ -4573,6 +5014,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF67EF21',
       Habilidade:
@@ -4580,6 +5022,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF01',
       Habilidade:
@@ -4587,6 +5030,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF02',
       Habilidade:
@@ -4594,6 +5038,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF03',
       Habilidade:
@@ -4601,6 +5046,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF04',
       Habilidade:
@@ -4608,6 +5054,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF05',
       Habilidade:
@@ -4615,6 +5062,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF06',
       Habilidade:
@@ -4622,6 +5070,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF07',
       Habilidade:
@@ -4629,6 +5078,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF08',
       Habilidade:
@@ -4636,6 +5086,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF09',
       Habilidade:
@@ -4643,6 +5094,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF10',
       Habilidade:
@@ -4650,6 +5102,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF11',
       Habilidade:
@@ -4657,6 +5110,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF12',
       Habilidade:
@@ -4664,6 +5118,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF13',
       Habilidade:
@@ -4671,6 +5126,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF14',
       Habilidade:
@@ -4678,6 +5134,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF15',
       Habilidade:
@@ -4685,6 +5142,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF16',
       Habilidade:
@@ -4692,6 +5150,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF17',
       Habilidade:
@@ -4699,6 +5158,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF18',
       Habilidade:
@@ -4706,6 +5166,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF19',
       Habilidade:
@@ -4713,6 +5174,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF20',
       Habilidade:
@@ -4720,6 +5182,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Educação Física',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF89EF21',
       Habilidade:
@@ -4727,509 +5190,574 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR01',
       Habilidade:
         'Pesquisar, apreciar e analisar formas distintas das artes visuais tradicionais e contemporâneas.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR02',
       Habilidade:
         'Pesquisar e analisar diferentes estilos visuais, contextualizando-os no tempo e no espaço.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR03',
       Habilidade:
         'Analisar situações nas quais as linguagens das artes visuais se integram às linguagens audiovisuais.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR04',
       Habilidade: 'Analisar os elementos constitutivos das artes visuais.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR05',
       Habilidade:
         'Experimentar e analisar diferentes formas de expressão artística.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR06',
       Habilidade:
         'Desenvolver processos de criação em artes visuais, com base em temas ou interesses artísticos, de modo individual, coletivo e colaborativo, fazendo uso de materiais, instrumentos e recursos convencionais, alternativos e digitais.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR07',
       Habilidade:
         'Dialogar com princípios conceituais, proposições temáticas, repertórios imagéticos e processos de criação nas produções visuais.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR08',
       Habilidade: 'Diferenciar as categorias artísticas.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR09',
       Habilidade: 'Pesquisar e analisar diferentes formas de expressão.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR10',
       Habilidade:
         'Explorar elementos constitutivos do movimento cotidiano e do movimento dançado, abordando criticamente o desenvolvimento das formas da dança em sua história tradicional e contemporânea.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR11',
       Habilidade: 'Experimentar e analisar os fatores de movimento na dança.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR12',
       Habilidade:
         'Investigar e experimentar procedimentos de improvisação e criação.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR13',
       Habilidade:
         'Investigar brincadeiras, jogos, danças coletivas e outras práticas de dança de diferentes matrizes estéticas e culturais.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR14',
       Habilidade:
         'Analisar e experimentar diferentes elementos e espaços para composição cênica e apresentação coreográfica.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR15',
       Habilidade:
         'Discutir as experiências pessoais e coletivas em dança vivenciadas na escola e em outros contextos.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR16',
       Habilidade:
         'Analisar criticamente, por meio da apreciação musical, usos e funções da música em seus contextos de produção e circulação, relacionando as práticas musicais às diferentes dimensões da vida social, cultural, política, histórica, econômica, estética e ética.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR17',
       Habilidade:
         'Explorar e analisar, criticamente, diferentes meios e equipamentos culturais de circulação da música e do conhecimento musical.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR19',
       Habilidade:
         'Identificar e analisar diferentes estilos musicais, contextualizando-os no tempo e no espaço, de modo a aprimorar a capacidade de apreciação da estética musical.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR20',
       Habilidade: 'Explorar e analisar elementos constitutivos da música.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR21',
       Habilidade:
         'Explorar e analisar fontes e materiais sonoros em práticas de composição/criação, execução e apreciação musical, reconhecendo timbres e características de instrumentos musicais diversos.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR22',
       Habilidade:
         'Explorar e identificar diferentes formas de registro musical, bem como procedimentos e técnicas de registro em áudio e audiovisual.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR23',
       Habilidade:
         'Explorar e criar improvisações e composições, convencionais ou não convencionais, com o intuito de expressar ideias musicais de maneira individual, coletiva e colaborativa.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR24',
       Habilidade:
         'Reconhecer e apreciar artistas e grupos de teatro brasileiros e estrangeiros de diferentes épocas.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR25',
       Habilidade: 'Identificar e analisar diferentes estilos cênicos.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR26',
       Habilidade:
         'Explorar diferentes elementos envolvidos na composição dos acontecimentos cênicos.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR27',
       Habilidade:
         'Pesquisar e criar formas de dramaturgias e espaços cênicos para o acontecimento teatral, em diálogo com o teatro contemporâneo.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR28',
       Habilidade: 'Investigar e experimentar diferentes funções teatrais.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR29',
       Habilidade:
         'Experimentar a gestualidade e as construções corporais e vocais.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º e 7º anos',
       Codigo: 'EF69AR30',
       Habilidade:
         'Compor improvisações e acontecimentos cênicos com base em textos dramáticos ou outros.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR01',
       Habilidade:
         'Pesquisar, apreciar e analisar formas distintas das artes visuais tradicionais e contemporâneas.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR02',
       Habilidade:
         'Pesquisar e analisar diferentes estilos visuais, contextualizando-os no tempo e no espaço.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR03',
       Habilidade:
         'Analisar situações nas quais as linguagens das artes visuais se integram às linguagens audiovisuais.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR04',
       Habilidade:
         'Analisar os elementos constitutivos das artes visuais na apreciação de diferentes produções artísticas.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR05',
       Habilidade:
         'Experimentar e analisar diferentes formas de expressão artística.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR06',
       Habilidade:
         'Desenvolver processos de criação em artes visuais, com base em temas ou interesses artísticos, de modo individual, coletivo e colaborativo, fazendo uso de materiais, instrumentos e recursos convencionais, alternativos e digitais.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR07',
       Habilidade:
         'Dialogar com princípios conceituais, proposições temáticas, repertórios imagéticos e processos de criação nas produções visuais.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR08',
       Habilidade: 'Diferenciar as categorias artísticas.',
-      Area: 'Artes Visuais',
+            AreaArte: 'Artes Visuais',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR09',
       Habilidade:
         'Pesquisar e analisar diferentes formas de expressão, representação e encenação da dança.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR10',
       Habilidade:
         'Explorar elementos constitutivos do movimento cotidiano e do movimento dançado, abordando criticamente o desenvolvimento das formas da dança em sua história tradicional e contemporânea.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR11',
       Habilidade: 'Experimentar e analisar os fatores de movimento.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR12',
       Habilidade:
         'Investigar e experimentar procedimentos de improvisação e criação.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR13',
       Habilidade:
         'Investigar brincadeiras, jogos, danças coletivas e outras práticas de dança de diferentes matrizes estéticas e culturais como referência para a criação e a composição de danças autorais, individualmente e em grupo.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR14',
       Habilidade:
         'Analisar e experimentar diferentes elementos e espaços para composição cênica e apresentação coreográfica.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR15',
       Habilidade:
         'Discutir as experiências pessoais e coletivas em dança vivenciadas na escola e em outros contextos, problematizando estereótipos e preconceitos.',
-      Area: 'Dança',
+            AreaArte: 'Dança',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR16',
       Habilidade:
         'Analisar criticamente usos e funções da música em seus contextos de produção e circulação, relacionando as práticas musicais às diferentes dimensões da vida social, cultural, política, histórica, econômica, estética e ética.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR17',
       Habilidade:
         'Explorar e analisar, criticamente, diferentes meios e equipamentos culturais de circulação da música e do conhecimento musical.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR18',
       Habilidade:
         'Reconhecer e apreciar o papel de músicos e grupos de música brasileiros e estrangeiros que contribuíram para o desenvolvimento de formas e gêneros musicais.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR19',
       Habilidade:
         'Identificar e analisar diferentes estilos musicais, contextualizando-os no tempo e no espaço, de modo a aprimorar a capacidade de apreciação da estética musical.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR20',
       Habilidade:
         'Explorar e analisar elementos constitutivos da música, por meio de recursos tecnológicos.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR21',
       Habilidade:
         'Explorar e analisar fontes e materiais sonoros em práticas de composição/criação, execução e apreciação musical, reconhecendo timbres e características de instrumentos musicais diversos.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR22',
       Habilidade:
         'Explorar e identificar diferentes formas de registro musical, bem como procedimentos e técnicas de registro em áudio e audiovisual.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR23',
       Habilidade:
         'Explorar e criar improvisações, composições, arranjos, jingles e trilhas sonoras, utilizando vozes, sons corporais e/ou instrumentos acústicos ou eletrônicos, convencionais ou não convencionais, de forma a expressar ideias musicais de maneira individual, coletiva e colaborativa.',
-      Area: 'Música',
+            AreaArte: 'Música',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR24',
       Habilidade:
         'Reconhecer e apreciar artistas e grupos de teatro brasileiros e estrangeiros de diferentes épocas, investigar os modos de criação, de produção, de divulgação, de circulação e de organização da atuação profissional em teatro.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR25',
       Habilidade:
         'Identificar e analisar diferentes estilos cênicos, contextualizando-os no tempo e no espaço de modo a aprimorar a capacidade de apreciação da estética teatral.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR26',
       Habilidade:
         'Explorar diferentes elementos envolvidos na composição dos acontecimentos cênicos (figurinos, adereços, cenário, iluminação e sonoplastia) e reconhecer seus vocabulários.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR27',
       Habilidade:
         'Pesquisar e criar formas de dramaturgias e espaços cênicos para o acontecimento teatral, em diálogo com o teatro contemporâneo.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR28',
       Habilidade:
         'Investigar e experimentar diferentes funções teatrais e discutir os limites e os desafios do trabalho artístico coletivo e colaborativo.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR29',
       Habilidade:
         'Experimentar a gestualidade e as construções corporais e vocais de maneira imaginativa na improvisação teatral e no jogo cênico.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR30',
       Habilidade:
         'Compor improvisações e acontecimentos cênicos com base em textos dramáticos ou outros estímulos, caracterizar personagens e considerar a relação com o espectador.',
-      Area: 'Teatro',
+            AreaArte: 'Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR31',
       Habilidade:
         'Relacionar as práticas artísticas às diferentes dimensões da vida social, cultural, política, histórica, econômica, estética e ética.',
-      Area: 'Artes Visuais / Dança / Música / Teatro',
+            AreaArte: 'Artes Visuais / Dança / Música / Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR32',
       Habilidade:
         'Projetos temáticos e relações entre diversas linguagens artísticas.',
-      Area: 'Artes Visuais / Dança / Música / Teatro',
+            AreaArte: 'Artes Visuais / Dança / Música / Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR33',
       Habilidade:
         'Analisar aspectos históricos, sociais e políticos da produção artística, de modo a problematizar as narrativas eurocêntricas e as diversas categorizações da arte (arte, artesanato, folclore, design etc.).',
-      Area: 'Artes Visuais / Dança / Música / Teatro',
+            AreaArte: 'Artes Visuais / Dança / Música / Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR34',
       Habilidade:
         'Analisar e valorizar o patrimônio cultural, material e imaterial.',
-      Area: 'Artes Visuais / Dança / Música / Teatro',
+            AreaArte: 'Artes Visuais / Dança / Música / Teatro',
     },
     {
       Disciplina: 'Arte',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º e 9º anos',
       Codigo: 'EF69AR35',
       Habilidade:
         'Identificar e manipular diferentes tecnologias e recursos digitais.',
-      Area: 'Artes Visuais / Dança / Música / Teatro',
+            AreaArte: 'Artes Visuais / Dança / Música / Teatro',
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06ER01',
       Habilidade:
@@ -5237,6 +5765,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06ER02',
       Habilidade:
@@ -5244,6 +5773,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06ER03',
       Habilidade:
@@ -5251,6 +5781,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06ER07',
       Habilidade:
@@ -5258,6 +5789,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06ER06',
       Habilidade:
@@ -5265,6 +5797,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07ER06',
       Habilidade:
@@ -5272,6 +5805,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07ER08',
       Habilidade:
@@ -5279,6 +5813,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07ER01',
       Habilidade:
@@ -5286,6 +5821,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07ER02',
       Habilidade:
@@ -5293,6 +5829,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07ER07',
       Habilidade:
@@ -5300,6 +5837,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07ER04',
       Habilidade:
@@ -5307,6 +5845,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER01',
       Habilidade:
@@ -5314,6 +5853,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER02',
       Habilidade:
@@ -5321,6 +5861,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER03',
       Habilidade:
@@ -5328,6 +5869,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER04',
       Habilidade:
@@ -5335,6 +5877,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER05',
       Habilidade:
@@ -5342,6 +5885,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER06',
       Habilidade:
@@ -5349,6 +5893,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER07',
       Habilidade:
@@ -5356,6 +5901,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER01',
       Habilidade:
@@ -5363,6 +5909,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER02',
       Habilidade:
@@ -5370,6 +5917,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER05',
       Habilidade:
@@ -5377,6 +5925,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER03',
       Habilidade:
@@ -5384,6 +5933,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER04',
       Habilidade:
@@ -5391,6 +5941,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER06',
       Habilidade:
@@ -5398,6 +5949,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER07',
       Habilidade:
@@ -5405,6 +5957,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER08',
       Habilidade:
@@ -5412,6 +5965,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06ER-1',
       Habilidade:
@@ -5419,6 +5973,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06ER-2',
       Habilidade:
@@ -5426,6 +5981,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '6º ano',
       Codigo: 'EF06ER-3',
       Habilidade:
@@ -5433,6 +5989,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF06ER-4',
       Habilidade:
@@ -5440,6 +5997,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07ER-5',
       Habilidade:
@@ -5447,6 +6005,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '7º ano',
       Codigo: 'EF07ER-6',
       Habilidade:
@@ -5454,6 +6013,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER-7',
       Habilidade:
@@ -5461,6 +6021,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER08',
       Habilidade:
@@ -5468,6 +6029,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER-8',
       Habilidade:
@@ -5475,6 +6037,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER-9',
       Habilidade:
@@ -5482,6 +6045,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '8º ano',
       Codigo: 'EF08ER-9',
       Habilidade:
@@ -5489,6 +6053,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER-11',
       Habilidade:
@@ -5496,6 +6061,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER-12',
       Habilidade:
@@ -5503,6 +6069,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER-13',
       Habilidade:
@@ -5510,6 +6077,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Ensino Religioso',
+      Area: 'Ciências Humanas e Sociais Aplicadas',
       Ano: '9º ano',
       Codigo: 'EF09ER-14',
       Habilidade:
@@ -5517,6 +6085,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI01',
       Habilidade:
@@ -5524,6 +6093,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI02',
       Habilidade:
@@ -5531,6 +6101,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI03',
       Habilidade:
@@ -5538,6 +6109,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI04',
       Habilidade:
@@ -5545,6 +6117,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI05',
       Habilidade:
@@ -5552,6 +6125,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI06',
       Habilidade:
@@ -5559,6 +6133,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI07',
       Habilidade:
@@ -5566,6 +6141,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI08',
       Habilidade:
@@ -5573,12 +6149,14 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI09',
       Habilidade: 'Localizar informações específicas em texto.',
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI10',
       Habilidade:
@@ -5586,6 +6164,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI11',
       Habilidade:
@@ -5593,6 +6172,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI12',
       Habilidade:
@@ -5600,6 +6180,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI13',
       Habilidade:
@@ -5607,6 +6188,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI14',
       Habilidade:
@@ -5614,6 +6196,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI15',
       Habilidade:
@@ -5621,6 +6204,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI16',
       Habilidade:
@@ -5628,6 +6212,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI17',
       Habilidade:
@@ -5635,6 +6220,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI18',
       Habilidade:
@@ -5642,6 +6228,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI19',
       Habilidade:
@@ -5649,6 +6236,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI20',
       Habilidade:
@@ -5656,6 +6244,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI21',
       Habilidade:
@@ -5663,6 +6252,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI22',
       Habilidade:
@@ -5670,6 +6260,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI23',
       Habilidade:
@@ -5677,6 +6268,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI24',
       Habilidade:
@@ -5684,6 +6276,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI25',
       Habilidade:
@@ -5691,6 +6284,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '6º ano',
       Codigo: 'EF06LI26',
       Habilidade:
@@ -5698,6 +6292,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI01',
       Habilidade:
@@ -5705,6 +6300,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI02',
       Habilidade:
@@ -5712,6 +6308,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI03',
       Habilidade:
@@ -5719,6 +6316,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI04',
       Habilidade:
@@ -5726,6 +6324,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI05',
       Habilidade:
@@ -5733,6 +6332,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI06',
       Habilidade:
@@ -5740,6 +6340,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI07',
       Habilidade:
@@ -5747,6 +6348,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI08',
       Habilidade:
@@ -5754,12 +6356,14 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI09',
       Habilidade: 'Selecionar a informação desejada em um texto.',
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI10',
       Habilidade:
@@ -5767,6 +6371,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI11',
       Habilidade:
@@ -5774,6 +6379,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI12',
       Habilidade:
@@ -5781,6 +6387,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI13',
       Habilidade:
@@ -5788,6 +6395,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI14',
       Habilidade:
@@ -5795,6 +6403,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI15',
       Habilidade:
@@ -5802,6 +6411,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI16',
       Habilidade:
@@ -5809,6 +6419,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI17',
       Habilidade:
@@ -5816,6 +6427,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI18',
       Habilidade:
@@ -5823,6 +6435,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI19',
       Habilidade:
@@ -5830,6 +6443,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI20',
       Habilidade:
@@ -5837,6 +6451,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI21',
       Habilidade:
@@ -5844,6 +6459,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI22',
       Habilidade:
@@ -5851,6 +6467,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '7º ano',
       Codigo: 'EF07LI23',
       Habilidade:
@@ -5858,6 +6475,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI01',
       Habilidade:
@@ -5865,6 +6483,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI02',
       Habilidade:
@@ -5872,6 +6491,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI03',
       Habilidade:
@@ -5879,6 +6499,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI04',
       Habilidade:
@@ -5886,6 +6507,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI05',
       Habilidade:
@@ -5893,6 +6515,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI06',
       Habilidade:
@@ -5900,6 +6523,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI07',
       Habilidade:
@@ -5907,6 +6531,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI08',
       Habilidade:
@@ -5914,6 +6539,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI09',
       Habilidade:
@@ -5921,6 +6547,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI10',
       Habilidade:
@@ -5928,6 +6555,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI11',
       Habilidade:
@@ -5935,6 +6563,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI12',
       Habilidade:
@@ -5942,6 +6571,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI13',
       Habilidade:
@@ -5949,6 +6579,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI14',
       Habilidade:
@@ -5956,6 +6587,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI15',
       Habilidade:
@@ -5963,6 +6595,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI16',
       Habilidade:
@@ -5970,6 +6603,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI17',
       Habilidade:
@@ -5977,6 +6611,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI18',
       Habilidade:
@@ -5984,6 +6619,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI19',
       Habilidade:
@@ -5991,6 +6627,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '8º ano',
       Codigo: 'EF08LI20',
       Habilidade:
@@ -5998,6 +6635,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI01',
       Habilidade:
@@ -6005,6 +6643,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI02',
       Habilidade:
@@ -6012,6 +6651,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI03',
       Habilidade:
@@ -6019,6 +6659,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI04',
       Habilidade:
@@ -6026,6 +6667,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI05',
       Habilidade:
@@ -6033,6 +6675,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI06',
       Habilidade:
@@ -6040,6 +6683,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI07',
       Habilidade:
@@ -6047,6 +6691,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI08',
       Habilidade:
@@ -6054,6 +6699,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI09',
       Habilidade:
@@ -6061,6 +6707,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI10',
       Habilidade:
@@ -6068,6 +6715,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI11',
       Habilidade:
@@ -6075,6 +6723,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI12',
       Habilidade:
@@ -6082,6 +6731,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI13',
       Habilidade:
@@ -6089,6 +6739,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI14',
       Habilidade:
@@ -6096,6 +6747,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI15',
       Habilidade:
@@ -6103,6 +6755,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI16',
       Habilidade:
@@ -6110,6 +6763,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI17',
       Habilidade:
@@ -6117,6 +6771,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI18',
       Habilidade:
@@ -6124,6 +6779,7 @@ export class HabilidadeUtil {
     },
     {
       Disciplina: 'Língua Inglesa',
+      Area: 'Linguagens e suas Tecnologias',
       Ano: '9º ano',
       Codigo: 'EF09LI19',
       Habilidade:

@@ -22,7 +22,7 @@
                     <small class="p-error">O campo é obrigatório</small>
                     }
                 </div>
-                <div class="col-6 p-1">
+                <div class="col-12 md:col-6 p-1">
                     <label for="cDataInicio" class="font-semibold">Data de vigência:*</label>
                     <p-dropdown id="ddSerieAno" formControlName="data" [options]="datasSelecionaveis"
                         placeholder="Selecione um período" styleClass="w-full" (onChange)="onChangeData($event)">
@@ -32,7 +32,7 @@
                     }
                 </div>
                 @if (escola.value != 'CEJA') {
-                <div class="col-6 p-1">
+                <div class="col-12 md:col-6 p-1">
                     <label for="ddSerieAno" class="font-semibold">Série/Ano:*</label>
                     <p-dropdown id="ddSerieAno" formControlName="serieAno" [options]="seriesAnosSelecionaveis"
                         placeholder="Selecione uma Série/Ano" [group]="true" styleClass="w-full"
@@ -50,7 +50,7 @@
                     <small class="p-error">O campo é obrigatório</small>
                     }
                 </div>
-                <div class="col-6 p-1">
+                <div class="col-12 md:col-6 p-1">
                     <label for="ddDisciplinas" class="font-semibold">Disciplina:*</label>
                     <p-dropdown id="ddDisciplinas" formControlName="disciplina" [options]="disciplinas"
                         placeholder="Selecione uma disciplina" [group]="serieAno.value?.includes('Ensino Médio')"
@@ -66,7 +66,7 @@
                     }
                 </div>
                 } @else if (escola.value == 'CEJA'){
-                <div class="col-6 p-1">
+                <div class="col-12 md:col-6 p-1">
                     <label for="ddSerieAno" class="font-semibold">Série/Ano:*</label>
                     <p-multiSelect id="ddSerieAno" formControlName="serieAno" [options]="seriesAnosSelecionaveis"
                         placeholder="Selecione uma Série/Ano" [group]="true" styleClass="w-full"
@@ -81,7 +81,7 @@
                     <small class="p-error">O campo é obrigatório</small>
                     }
                 </div>
-                <div class="col-3 p-1">
+                <div class="col-12 md:col-6 p-1">
                     <label for="ddAreaCeja" class="font-semibold">Área:*</label>
                     <p-multiSelect id="ddAreaCeja" formControlName="areaCeja" [options]="areasCeja"
                         placeholder="Selecione uma area" styleClass="w-full" (onChange)="onChangeAreaCeja($event)">
@@ -90,24 +90,9 @@
                     <small class="p-error">O campo é obrigatório</small>
                     }
                 </div>
-                <div class="col-3 p-1">
-                    <label for="ddDisciplinas" class="font-semibold">Disciplina:*</label>
-                    <p-dropdown id="ddDisciplinas" formControlName="disciplina" [options]="disciplinas"
-                        placeholder="Selecione uma disciplina" [group]="serieAno.value?.includes('Ensino Médio')"
-                        styleClass="w-full" (onChange)="onChangeDisciplina($event)">
-                        <ng-template let-group pTemplate="group">
-                            <div class="flex align-items-center">
-                                <span>{{ group.label }}</span>
-                            </div>
-                        </ng-template>
-                    </p-dropdown>
-                    @if (disciplina.invalid && (disciplina.dirty || disciplina.touched)) {
-                    <small class="p-error">O campo é obrigatório</small>
-                    }
-                </div>
                 }
 
-                <div class="col-8 p-1">
+                <div class="col-12 md:col-8 p-1">
                     <label for="itProfessor" class="font-semibold">Professor:*</label>
                     <input id="itProfessor" formControlName="professor" pInputText maxlength="200" class="w-full"
                         placeholder="Digite seu nome" />
@@ -115,7 +100,7 @@
                     <small class="p-error">O campo é obrigatório</small>
                     }
                 </div>
-                <div class="col-4 p-1">
+                <div class="col-12 md:col-4 p-1">
                     <label for="inQuantidadeAulas" class="font-semibold">Quantidade de {{(escola.value == 'CEJA' ?
                         'semanas' : 'aulas')}}:*</label>
                     <p-inputNumber id="inQuantidadeAulas" formControlName="quantidadeAulas" inputStyleClass="text-right"
@@ -155,10 +140,10 @@
             }
         </div>
         }
-        <div class="col-12 p-2">
+        <div class="col-12 p-2" *ngIf="escola.value != 'CEJA'">
             <span class="text-xl font-semibold">Competências</span><span class="text-color-secondary">
                 @if(escola.value?.includes('CEDUP') && serieAno.value?.includes('Ensino Técnico')) { (max. 3)} @else {
-                (max. 1)}
+                (max. 2)}
             </span>
             <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
             @if (!(serieAno.valid && disciplina.valid)) {
@@ -366,7 +351,11 @@
         </div>
         }
         <div class="col-12 p-2">
-            <span class="text-xl font-semibold">Caminho Metodológico</span>
+            @if (!this.serieAno.value?.includes('Ensino Técnico') && (this.disciplina.value?.includes('Língua Portuguesa')) || this.disciplina.value?.includes('Matemática')) {
+                <span class="text-xl font-semibold">Caminho Metodológico e Caminho Metodológico da Recomposição da Aprendizagem</span>
+            } @else {
+                <span class="text-xl font-semibold">Caminho Metodológico</span>
+            }
             <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
             <div formArrayName="caminhoMetodologico" class="flex flex-column gap-3">
                 @for (ctrl of caminhoMetodologico.controls; track $index) {
@@ -384,21 +373,6 @@
             </div>
         </div>
         @if(!this.escola.value?.includes('CEJA')) {
-        @if(!this.serieAno.value?.includes('Ensino Técnico') && (disciplina.value?.includes('Língua Portuguesa') ||
-        disciplina.value?.includes('Matemática'))) {
-        <div class="col-12 p-2">
-            <span class="text-xl font-semibold">Caminho Metodológico da Recomposição de Aprendizagem</span>
-            <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
-            <div class="w-full">
-                <textarea rows="5" cols="30" pInputTextarea formControlName="caminhoMetodologicoRecomposicao"
-                    class="w-full" placeholder="Digite aqui o caminho metodológico"></textarea>
-            </div>
-            @if (caminhoMetodologicoRecomposicao.invalid && (caminhoMetodologicoRecomposicao.dirty ||
-            caminhoMetodologicoRecomposicao.touched)) {
-            <small class="p-error">O campo é obrigatório</small>
-            }
-        </div>
-        }
         <div class="col-12 p-2">
             <span class="text-xl font-semibold">Recursos Pedagógicos</span>
             <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
@@ -578,8 +552,11 @@
                     placeholder="Digite aqui outras referências que não estejam na lista."></textarea>
             </div>
         </div>
-        <div class="col-12 p-4 text-right">
-            <p-button label="Gerar PDF" (onClick)="gerarPdf()"></p-button>
+        <div class="col-6 p-4 text-left">
+            <p-button label="Novo Plano" (onClick)="reload()" severity="secondary" icon="pi pi-refresh"></p-button>
+        </div>
+        <div class="col-6 p-4 text-right">
+            <p-button label="Gerar PDF" (onClick)="gerarPdf()" icon="pi pi-file-pdf"></p-button>
         </div>
         }
     </div>

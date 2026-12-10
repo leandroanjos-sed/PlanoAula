@@ -285,7 +285,7 @@ export class PlanejamentoComponent {
       escola: new FormControl(undefined, Validators.required),
       data: new FormControl(undefined, Validators.required),
       serieAno: new FormControl(undefined, Validators.required),
-      disciplina: new FormControl(undefined, Validators.required),
+      disciplina: new FormControl(),
       professor: new FormControl(undefined, Validators.required),
       quantidadeAulas: new FormControl(1, [
         Validators.required,
@@ -306,7 +306,6 @@ export class PlanejamentoComponent {
       ]),
       objetoConhecimentoRecomposicao: new FormControl(),
       caminhoMetodologico: new FormArray<FormControl<string>>([]),
-      caminhoMetodologicoRecomposicao: new FormControl(),
       recomposicaoAprendizagem: new FormControl(),
       adaptacaoCurricular: new FormControl('', Validators.required),
       naoPossuiAdaptacaoCurricular: new FormControl(false),
@@ -411,9 +410,6 @@ export class PlanejamentoComponent {
   get criteriosAvaliacaoCurriculoDigital() {
     return this.planejamentoForm.get('criteriosAvaliacaoCurriculoDigital')!;
   }
-  get caminhoMetodologicoRecomposicao() {
-    return this.planejamentoForm.get('caminhoMetodologicoRecomposicao')!;
-  }
   get competenciaGeral() {
     return this.planejamentoForm.get('competenciaGeral');
   }
@@ -493,7 +489,9 @@ export class PlanejamentoComponent {
     if (event.value?.includes('CEJA')) {
       this.serieAno.setValue(undefined);
       this.disciplina.setValue(undefined);
-
+      this.competencia.setValue(undefined);
+      this.competencia.removeValidators(Validators.required);
+      this.disciplina.removeValidators(Validators.required);
       this.criteriosAvaliacao.removeValidators([
         Validators.required,
         Validators.minLength(1),
@@ -517,6 +515,8 @@ export class PlanejamentoComponent {
         Validators.required,
         Validators.minLength(1),
       ]);
+      this.disciplina.addValidators(Validators.required);
+      this.competencia.addValidators(Validators.required);
       this.objetoConhecimento.addValidators(Validators.required);
       this.planejamentoForm.removeControl('areaCeja');
       this.planejamentoForm.removeControl('questaoMotriz');
@@ -1004,25 +1004,25 @@ export class PlanejamentoComponent {
             (t) =>
               this.disciplina.value?.includes(t.Disciplina) &&
               t.Ano?.includes(this.serieAno.value[0]) &&
-              t.Area?.includes('Teatro'),
+              t.AreaArte?.includes('Teatro'),
           );
         this.habilidadesDanca = HabilidadeUtil.habilidadesAnosFinais.filter(
           (t) =>
             this.disciplina.value?.includes(t.Disciplina) &&
             t.Ano?.includes(this.serieAno.value[0]) &&
-            t.Area?.includes('Dança'),
+            t.AreaArte?.includes('Dança'),
         );
         this.habilidadesMusica = HabilidadeUtil.habilidadesAnosFinais.filter(
           (t) =>
             this.disciplina.value?.includes(t.Disciplina) &&
             t.Ano?.includes(this.serieAno.value[0]) &&
-            t.Area?.includes('Música'),
+            t.AreaArte?.includes('Música'),
         );
         this.habilidadesTeatro = HabilidadeUtil.habilidadesAnosFinais.filter(
           (t) =>
             this.disciplina.value?.includes(t.Disciplina) &&
             t.Ano?.includes(this.serieAno.value[0]) &&
-            t.Area?.includes('Teatro'),
+            t.AreaArte?.includes('Teatro'),
         );
 
         this.planejamentoForm.addValidators(
@@ -1140,10 +1140,6 @@ export class PlanejamentoComponent {
         Validators.required,
         Validators.minLength(1),
       ]);
-      this.caminhoMetodologicoRecomposicao.addValidators([
-        Validators.required,
-        Validators.minLength(1),
-      ]);
       this.objetoConhecimentoRecomposicao.addValidators([
         Validators.required,
         Validators.minLength(1),
@@ -1153,16 +1149,11 @@ export class PlanejamentoComponent {
         Validators.required,
         Validators.minLength(1),
       ]);
-      this.caminhoMetodologicoRecomposicao.removeValidators([
-        Validators.required,
-        Validators.minLength(1),
-      ]);
       this.objetoConhecimentoRecomposicao.removeValidators([
         Validators.required,
         Validators.minLength(1),
       ]);
     }
-    this.caminhoMetodologicoRecomposicao.updateValueAndValidity();
     this.recomposicaoAprendizagem.updateValueAndValidity();
     this.objetoConhecimentoRecomposicao.updateValueAndValidity();
 
@@ -1235,40 +1226,6 @@ export class PlanejamentoComponent {
     } else {
       this.planejamentoForm.removeControl('competenciaGeral');
     }
-
-    if (this.escola.value == 'CEJA') {
-      if (
-        this.serieAno.value &&
-        this.serieAno.value[0].includes('Ensino Fundamental')
-      ) {
-        this.habilidades = HabilidadeUtil.habilidadesAnosFinais.filter(
-          (t) =>
-            this.serieAno.value
-              .map((j: string) => j.substring(0, 2))
-              .some((s: string) => t.Ano.includes(s)) &&
-            event.value.includes(t.Disciplina),
-        );
-
-        this.competencias = CompetenciaUtil.competenciasAnosFinais;
-        this.competencias = this.competencias.filter((t) =>
-          event.value?.includes(t.Disciplina),
-        );
-        this.competencias = this.competencias;
-      }
-      if (
-        this.serieAno.value &&
-        this.serieAno.value[0].includes('Ensino Médio')
-      ) {
-        this.habilidades = HabilidadeUtil.habilidadesEnsinoMedio.filter(
-          (t) => t.Area == this.areaCeja?.value,
-        );
-
-        this.competencias = this.competencias.filter((t) =>
-          event.value?.includes(t.Area),
-        );
-        this.competencias = this.competencias;
-      }
-    }
   }
 
   onChangeCompetencia(event: ListboxChangeEvent) {
@@ -1284,11 +1241,11 @@ export class PlanejamentoComponent {
           summary: 'Aviso',
         });
       }
-    } else if (event.value?.length > 1) {
+    } else if (event.value?.length > 2) {
       event.value?.pop();
       this.messageService.add({
         severity: 'info',
-        detail: 'Máximo de uma competência por plano de aula!',
+        detail: 'Máximo de duas competências por plano de aula!',
         summary: 'Aviso',
       });
     }
@@ -1522,90 +1479,43 @@ export class PlanejamentoComponent {
   }
 
   onChangeAreaCeja(event: MultiSelectChangeEvent) {
-    if (this.serieAno.value == undefined || this.serieAno.value.length == 0) {
-      event.value.pop();
-      this.messageService.add({
-        severity: 'info',
-        detail: 'Selecione uma Série/Ano antes!',
-        summary: 'Aviso',
-      });
-      return;
-    }
+    this.planejamentoForm.addControl(
+      'areaLinguagens',
+      new FormControl(undefined, Validators.required),
+    );
+    this.planejamentoForm.addControl(
+      'areaMatematica',
+      new FormControl(undefined, Validators.required),
+    );
+    this.planejamentoForm.addControl(
+      'areaCienciasNatureza',
+      new FormControl(undefined, Validators.required),
+    );
 
-    this.disciplina.setValue(undefined);
-    this.disciplina.updateValueAndValidity();
-    this.disciplinas = [];
-    const selecionadas: string[] = event.value;
+    this.planejamentoForm.addControl(
+      'areaCienciasHumanas',
+      new FormControl(undefined, Validators.required),
+    );
 
-    if (selecionadas.includes('Linguagens e suas Tecnologias')) {
-      this.disciplinas.push(
-        'Língua Portuguesa',
-        'Língua Inglesa',
-        'Arte',
-        'Educação Física',
+    if (
+      this.serieAno.value &&
+      this.serieAno.value[0].includes('Ensino Fundamental')
+    ) {
+      this.habilidades = HabilidadeUtil.habilidadesAnosFinais.filter(
+        (t) =>
+          this.serieAno.value
+            .map((j: string) => j.substring(0, 2))
+            .some((s: string) => t.Ano.includes(s)) &&
+          event.value.includes(t.Area),
       );
-      if (!this.planejamentoForm.contains('areaLinguagens')) {
-        this.planejamentoForm.addControl(
-          'areaLinguagens',
-          new FormControl(undefined, Validators.required),
-        );
-      }
-    } else {
-      this.planejamentoForm.removeControl('areaLinguagens');
     }
-
-    // Matemática
-    if (selecionadas.includes('Matemática e suas Tecnologias')) {
-      this.disciplinas.push('Matemática');
-      if (!this.planejamentoForm.contains('areaMatematica')) {
-        this.planejamentoForm.addControl(
-          'areaMatematica',
-          new FormControl(undefined, Validators.required),
-        );
-      }
-    } else {
-      this.planejamentoForm.removeControl('areaMatematica');
-    }
-
-    // Ciências da Natureza
-    if (selecionadas.includes('Ciências da Natureza e suas Tecnologias')) {
-      if (this.serieAno.value[0].includes('Ensino Médio')) {
-        this.disciplinas.push('Biologia', 'Química', 'Física');
-      } else {
-        this.disciplinas.push('Ciências');
-      }
-
-      if (!this.planejamentoForm.contains('areaCienciasNatureza')) {
-        this.planejamentoForm.addControl(
-          'areaCienciasNatureza',
-          new FormControl(undefined, Validators.required),
-        );
-      }
-    } else {
-      this.planejamentoForm.removeControl('areaCienciasNatureza');
-    }
-
-    // Ciências Humanas
-    if (selecionadas.includes('Ciências Humanas e Sociais Aplicadas')) {
-      if (this.serieAno.value[0].includes('Ensino Médio')) {
-        this.disciplinas.push(
-          'Geografia',
-          'Histórica',
-          'Filosofia',
-          'Sociologia',
-        );
-      } else {
-        this.disciplinas.push('Geografia', 'Histórica', 'Ensino Religioso');
-      }
-
-      if (!this.planejamentoForm.contains('areaCienciasHumanas')) {
-        this.planejamentoForm.addControl(
-          'areaCienciasHumanas',
-          new FormControl(undefined, Validators.required),
-        );
-      }
-    } else {
-      this.planejamentoForm.removeControl('areaCienciasHumanas');
+    if (
+      this.serieAno.value &&
+      this.serieAno.value[0].includes('Ensino Médio')
+    ) {
+      this.habilidades = HabilidadeUtil.habilidadesEnsinoMedio.filter((t) =>
+        this.areaCeja?.value?.some((a: string) => a == t.Area),
+      );
     }
   }
 
@@ -1807,12 +1717,14 @@ export class PlanejamentoComponent {
     });
 
     let body: any[] = [];
-    body.push([
-      'Componente curricular',
-      (dados.disciplina?.competenciasGerais
-        ? dados.disciplina.disciplina
-        : dados.disciplina) ?? '',
-    ]);
+    if (dados.escola != 'CEJA') {
+      body.push([
+        'Componente curricular',
+        (dados.disciplina?.competenciasGerais
+          ? dados.disciplina.disciplina
+          : dados.disciplina) ?? '',
+      ]);
+    }
     body.push(['Professor', dados.professor ?? '']);
 
     if (isEnsinoTecnico && dados.competenciaGeral) {
@@ -1824,12 +1736,14 @@ export class PlanejamentoComponent {
       ]);
     }
 
-    body.push([
-      'Competências       específicas da área',
-      dados.competencia
-        ?.map((t: any) => t.Numero + ' - ' + t.Competencia)
-        ?.join('\n\n') ?? '',
-    ]);
+    if (dados.escola != 'CEJA') {
+      body.push([
+        'Competências       específicas da área',
+        dados.competencia
+          ?.map((t: any) => t.Numero + ' - ' + t.Competencia)
+          ?.join('\n\n') ?? '',
+      ]);
+    }
 
     if (dados.escola == 'CEJA') {
       body.push(['Tema Gerador', dados.temaGerador ?? '']);
@@ -1979,17 +1893,7 @@ export class PlanejamentoComponent {
       'Caminho Metodológico',
       this.formatarCaminho(dados.caminhoMetodologico) ?? '',
     ]);
-    if (
-      !isEnsinoTecnico &&
-      (this.disciplina.value?.includes('Língua Portuguesa') ||
-        this.disciplina.value?.includes('Matemática')) &&
-      dados.escola != 'CEJA'
-    ) {
-      body.push([
-        'Caminho Metodológico da Recomposição',
-        dados.caminhoMetodologicoRecomposicao ?? '',
-      ]);
-    }
+
     if (dados.outrosRecursos?.length > 0) {
       dados.recurso.push(dados.outrosRecursos);
     }
@@ -2085,6 +1989,10 @@ export class PlanejamentoComponent {
           `${this.escola.value == 'CEJA' ? 'Semana' : 'Aula'} ${i + 1}:\n${conteudo.trim()}`,
       )
       .join('\n');
+  }
+
+  reload(){
+    window.location.reload();
   }
 }
 
