@@ -210,11 +210,11 @@ export class PlanejamentoComponent {
     'Músicas',
     'Quadra poliesportiva',
     'Quadra de areia',
-    'Poste e bola de espiribol',
+    'Materiais esportivos',
+    'Balança e fita métrica',
     'Biblioteca',
     'Horta ou jardins',
     'Auditório',
-    'Mesas de tênis ou xadrez',
     'Caixa de som',
   ];
 
