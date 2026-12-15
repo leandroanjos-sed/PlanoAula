@@ -566,6 +566,10 @@ export class PlanejamentoComponent {
               label: 'Educação Física',
               value: 'Educação Física, Linguagens e suas Tecnologias',
             },
+            {
+              label: 'Lingua Estrangeira/Espanhol',
+              value: 'Lingua Estrangeira/Espanhol, Linguagens e suas Tecnologias',
+            },
           ],
         },
         {
