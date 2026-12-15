@@ -186,6 +186,8 @@ export class PlanejamentoComponent {
     'SANTA CATARINA. Secretaria de Estado da Educação. Proposta Curricular de Santa Catarina: formação integral na educação básica/Estado de Santa Catarina, 2014, 192p.',
     'SANTA CATARINA. Governo do Estado. Secretaria de Estado da Educação. Itinerário formativo de aprofundamento das áreas do conhecimento - IFA - Florianópolis, 2026.',
     'SANTA CATARINA. Secretaria de Estado da Educação. Currículo de Educação Digital da Rede Estadual de Santa Catarina – 2026. Florianópolis: Secretaria de Estado da Educação, 2026. 339 p. Disponível em: PDF institucional.',
+    'Santa Catarina. Governo do Estado. Secretaria de Estado da Educação. Currículo de Educação Digital da Rede Estadual de Santa Catarina - 2026 / Secretaria de Estado de Educação, 2026.',
+    'BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Computação – Complemento à BNCC. Brasília, DF: MEC, 2022. Disponível em: https://www.gov.br/mec/pt-br/escolas-conectadas/arquivos/BNCCComputaoCompletodiagramado.pdf.',
   ];
 
   recursos: any[] = [
