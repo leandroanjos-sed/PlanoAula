@@ -953,7 +953,7 @@ export class PlanejamentoComponent {
         );
       }
     } else {
-      if (this.referencias.length > 7) {
+      if (this.referencias.length > 8) {
         this.referencias = this.referencias.slice(0, 5);
       }
     }
