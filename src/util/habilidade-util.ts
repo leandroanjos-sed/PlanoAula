@@ -798,6 +798,14 @@ export class HabilidadeUtil {
       Area: 'Matemática e suas Tecnologias',
       Competencia: '3',
       SerieOrigem: '',
+      Codigo: 'EM13MAT305',
+      Habilidade:
+        'Resolver e elaborar problemas com funções logarítmicas nos quais seja necessário compreender e interpretar a variação das grandezas envolvidas, em contextos como os de abalos sísmicos, pH, radioatividade, Matemática Financeira, entre outros.',
+    },
+    {
+      Area: 'Matemática e suas Tecnologias',
+      Competencia: '3',
+      SerieOrigem: '',
       Codigo: 'EM13MAT306',
       Habilidade:
         'Resolver e elaborar problemas em contextos que envolvem fenômenos periódicos reais (ondas sonoras, fases da lua, movimentos cíclicos, entre outros) e comparar suas representações com as funções seno e cosseno, no plano cartesiano, com ou sem apoio de aplicativos de álgebra e geometria.',
@@ -841,6 +849,14 @@ export class HabilidadeUtil {
       Codigo: 'EM13MAT311',
       Habilidade:
         'Identificar e descrever o espaço amostral de eventos aleatórios, realizando contagem das possibilidades, para resolver e elaborar problemas que envolvem o cálculo da probabilidade de eventos em experimentos aleatórios sucessivos',
+    },
+    {
+      Area: 'Matemática e suas Tecnologias',
+      Competencia: '3',
+      SerieOrigem: '',
+      Codigo: 'EM13MAT312',
+      Habilidade:
+        'Resolver e elaborar problemas que envolvem o cálculo de probabilidade de eventos em experimentos aleatórios sucessivos.',
     },
     {
       Area: 'Matemática e suas Tecnologias',

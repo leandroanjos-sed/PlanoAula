@@ -1222,7 +1222,7 @@ export class PlanejamentoComponent {
       }
     }
 
-    if (
+    if (!this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       this.escola.value != 'CEJA'
@@ -1379,7 +1379,7 @@ export class PlanejamentoComponent {
     }
     this.habilidade.updateValueAndValidity();
 
-    if (
+    if ( 
       this.disciplina.value ||
       this.disciplina.value?.includes('Língua Portuguesa')
     ) {
@@ -1837,7 +1837,7 @@ export class PlanejamentoComponent {
       body.push(['Questão Motriz', dados.questaoMotriz ?? '']);
     }
 
-    if (
+    if (!this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       dados.escola != 'CEJA'
@@ -1913,7 +1913,7 @@ export class PlanejamentoComponent {
 
       body.push(['Habilidades de Língua Portuguesa', texto ?? '']);
     }
-    if (
+    if (!this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       dados.escola != 'CEJA'
@@ -1963,7 +1963,7 @@ export class PlanejamentoComponent {
       body.push(['Objetos de conhecimento', dados.objetoConhecimento ?? '']);
     }
 
-    if (
+    if (!this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       this.escola.value != 'CEJA'

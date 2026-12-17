@@ -162,7 +162,7 @@
             }
             }
         </div>
-        @if ((this.disciplina.value?.includes('Língua Portuguesa')
+        @if (!this.serieAno.value?.includes('Ensino Técnico') && (this.disciplina.value?.includes('Língua Portuguesa')
         || this.disciplina.value?.includes('Matemática')) && escola.value != 'CEJA'){
         <div class="col-12 p-2">
             <span class="text-xl font-semibold">Competências da Recomposição da Aprendizagem</span><span
@@ -282,7 +282,7 @@
             }
         </div>
         }
-        @if((disciplina.value?.includes('Língua Portuguesa') ||
+        @if(!this.serieAno.value?.includes('Ensino Técnico') && (disciplina.value?.includes('Língua Portuguesa') ||
         disciplina.value?.includes('Matemática')) && escola.value !='CEJA'){
         <div class="col-12 p-2">
             <span class="text-xl font-semibold">Habilidades da Recomposição da Aprendizagem</span><span
@@ -334,7 +334,7 @@
             <small class="p-error">O campo é obrigatório</small>
             }
         </div>
-        @if((disciplina.value?.includes('Língua Portuguesa') ||
+        @if(!this.serieAno.value?.includes('Ensino Técnico') && (disciplina.value?.includes('Língua Portuguesa') ||
         disciplina.value?.includes('Matemática')) && escola.value != 'CEJA') {
         <div class="col-12 p-2">
             <span class="text-xl font-semibold">Objetos de Conhecimento da Recomposição</span>
@@ -351,7 +351,7 @@
         </div>
         }
         <div class="col-12 p-2">
-            @if ((this.disciplina.value?.includes('Língua Portuguesa') ||
+            @if (!this.serieAno.value?.includes('Ensino Técnico') && (this.disciplina.value?.includes('Língua Portuguesa') ||
             this.disciplina.value?.includes('Matemática'))) {
             <span class="text-xl font-semibold">Caminho Metodológico e Caminho Metodológico da Recomposição da
                 Aprendizagem</span>
