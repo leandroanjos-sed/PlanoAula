@@ -66,6 +66,13 @@ export class PlanejamentoComponent {
   criteriosDeAvaliacaoCurriculoDigital: any[] = [];
   seriesAnosSelecionaveis: any[] = [];
   disciplinas: any[] = [];
+
+  get isEnsinoTecnicoVendas(): boolean { return this.serieAno?.value?.includes('Ensino Técnico Integrado em Vendas') ?? false;} 
+  get isEnsinoTecnicoAdministracao(): boolean { return this.serieAno?.value?.includes('Ensino Técnico Integrado em Administração') ?? false;}
+  get isEnsinoTecnicoAgricola(): boolean { return this.serieAno?.value?.includes('Ensino Técnico Agrícola') ?? false;}
+  get isEnsinoFundamental(): boolean { return this.serieAno?.value?.includes('Ensino Fundamental') ?? false;}
+  get isEnsinoMedio(): boolean { return this.serieAno?.value?.includes('Ensino Médio') ?? false;}
+
   escolas = [
     {
       label: 'São Lourenço do Oeste',
@@ -139,19 +146,55 @@ export class PlanejamentoComponent {
       label: 'Ensino Médio',
       value: 'ensino-medio',
       items: [
-        { label: '1º Ano', value: '1º Ano, Ensino Médio' },
-        { label: '2º Ano', value: '2º Ano, Ensino Médio' },
-        { label: '3º Ano', value: '3º Ano, Ensino Médio' },
+        { label: '1º Série', value: '1º Série, Ensino Médio' },
+        { label: '2º Série', value: '2º Série, Ensino Médio' },
+        { label: '3º Série', value: '3º Série, Ensino Médio' },
       ],
     },
     {
-      label: 'Ensino Técnico',
+      label: 'Ensino Técnico Agrícola',
       value: 'ensino-tecnico',
       items: [
-        { label: '1º Ano', value: '1º Ano, Ensino Técnico' },
-        { label: '2º Ano', value: '2º Ano, Ensino Técnico' },
-        { label: '3º Ano', value: '3º Ano, Ensino Técnico' },
-        { label: '4º Ano', value: '4º Ano, Ensino Técnico' },
+        { label: '1º Série', value: '1º Série, Ensino Técnico Agrícola' },
+        { label: '2º Série', value: '2º Série, Ensino Técnico Agrícola' },
+        { label: '3º Série', value: '3º Série, Ensino Técnico Agrícola' },
+        { label: '4º Série', value: '4º Série, Ensino Técnico Agrícola' },
+      ],
+    },
+    {
+      label: 'Ensino Técnico Integrado em Administração',
+      value: 'ensino-tecnico-administracao',
+      items: [
+        {
+          label: '1º Série',
+          value: '1º Série, Ensino Técnico Integrado em Administração',
+        },
+        {
+          label: '2º Série',
+          value: '2º Série, Ensino Técnico Integrado em Administração',
+        },
+        {
+          label: '3º Série',
+          value: '3º Série, Ensino Técnico Integrado em Administração',
+        },
+      ],
+    },
+    {
+      label: 'Ensino Técnico Integrado em Vendas',
+      value: 'ensino-tecnico-vendas',
+      items: [
+        {
+          label: '1º Série',
+          value: '1º Série, Ensino Técnico Integrado em Vendas',
+        },
+        {
+          label: '2º Série',
+          value: '2º Série, Ensino Técnico Integrado em Vendas',
+        },
+        {
+          label: '3º Série',
+          value: '3º Série, Ensino Técnico Integrado em Vendas',
+        },
       ],
     },
   ];
@@ -188,7 +231,7 @@ export class PlanejamentoComponent {
     'SANTA CATARINA. Secretaria de Estado da Educação. Currículo de Educação Digital da Rede Estadual de Santa Catarina – 2026. Florianópolis: Secretaria de Estado da Educação, 2026. 339 p. Disponível em: PDF institucional.',
     'Santa Catarina. Governo do Estado. Secretaria de Estado da Educação. Currículo de Educação Digital da Rede Estadual de Santa Catarina - 2026 / Secretaria de Estado de Educação, 2026.',
     'BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Computação – Complemento à BNCC. Brasília, DF: MEC, 2022. Disponível em: https://www.gov.br/mec/pt-br/escolas-conectadas/arquivos/BNCCComputaoCompletodiagramado.pdf.',
-    'OXFORD UNIVERSITY PRESS. Oxford escolar: dicionário de inglês-português e português-inglês. Oxford: Oxford University Press.'
+    'OXFORD UNIVERSITY PRESS. Oxford escolar: dicionário de inglês-português e português-inglês. Oxford: Oxford University Press.',
   ];
 
   recursos: any[] = [
@@ -217,6 +260,7 @@ export class PlanejamentoComponent {
     'Horta ou jardins',
     'Auditório',
     'Caixa de som',
+    'Dicionário'
   ];
 
   areasCeja = [
@@ -337,7 +381,7 @@ export class PlanejamentoComponent {
     return this.planejamentoForm.get('data')!;
   }
   get serieAno() {
-    return this.planejamentoForm.get('serieAno')!;
+    return this.planejamentoForm?.get('serieAno')!;
   }
   get disciplina() {
     return this.planejamentoForm.get('disciplina')!;
@@ -459,20 +503,21 @@ export class PlanejamentoComponent {
   onChangeEscola(event: DropdownChangeEvent) {
     //Sóror e Cedup não tem EF
     if (event.value?.includes('EEB Sóror Angélica')) {
-      this.seriesAnosSelecionaveis = [this.seriesAnos[1]];
+      this.seriesAnosSelecionaveis = [
+        this.seriesAnos[1],
+        this.seriesAnos[3],
+        this.seriesAnos[4],
+      ];
     } else if (event.value?.includes('CEDUP')) {
       this.seriesAnosSelecionaveis = [this.seriesAnos[1], this.seriesAnos[2]];
-    } else if (
-      event.value?.includes('EEB São Bernardino') ||
-      event.value?.includes('EEB Raul Pompéia') ||
-      event.value?.includes('EEB Profª Olga Nunes de Abreu') ||
-      event.value?.includes('EEB Maria Madalena de Moura Ferro') ||
-      event.value?.includes('EEB Santa Lúcia') ||
-      event.value?.includes('CEJA')
-    ) {
-      this.seriesAnosSelecionaveis = [this.seriesAnos[0], this.seriesAnos[1]];
+    } else if (event.value?.includes('EEB Emílio Garrastazu Médici')) {
+      this.seriesAnosSelecionaveis = [
+        this.seriesAnos[0],
+        this.seriesAnos[1],
+        this.seriesAnos[3],
+      ];
     } else {
-      this.seriesAnosSelecionaveis = this.seriesAnos;
+      this.seriesAnosSelecionaveis = [this.seriesAnos[0], this.seriesAnos[1]];
     }
 
     if (event.value?.includes('CEDUP')) {
@@ -486,7 +531,7 @@ export class PlanejamentoComponent {
       );
       this.recursos = [...this.recursos];
     } else {
-      this.recursos = this.recursos.slice(0, 24);
+      this.recursos = this.recursos.slice(0, 26);
     }
 
     if (event.value?.includes('CEJA')) {
@@ -568,7 +613,8 @@ export class PlanejamentoComponent {
             },
             {
               label: 'Lingua Estrangeira/Espanhol',
-              value: 'Lingua Estrangeira/Espanhol, Linguagens e suas Tecnologias',
+              value:
+                'Lingua Estrangeira/Espanhol, Linguagens e suas Tecnologias',
             },
           ],
         },
@@ -623,7 +669,7 @@ export class PlanejamentoComponent {
           ],
         },
       ];
-    } else if (event?.value?.includes('Ensino Técnico')) {
+    } else if (event?.value?.includes('Ensino Técnico Agrícola')) {
       if (event?.value?.startsWith('1')) {
         this.disciplinas = [
           {
@@ -821,11 +867,55 @@ export class PlanejamentoComponent {
           },
         ];
       }
+    } else if (event?.value?.includes('Ensino Técnico Integrado em Administração')) {
+      if (event?.value?.startsWith('1')) {
+        this.disciplinas = [
+          { label: 'Administração', value: 'Administração' },
+          { label: 'Direito', value: 'Direito' },
+          { label: 'Economia', value: 'Economia' },
+          { label: 'Contabilidade', value: 'Contabilidade' },
+        ];
+      } else if (event?.value?.startsWith('2')) {
+        this.disciplinas = [
+          { label: 'Gestão de Pessoas', value: 'Gestão de Pessoas' },
+          { label: 'Gestão da Qualidade', value: 'Gestão da Qualidade' },
+          { label: 'Empreendedorismo', value: 'Empreendedorismo' },
+          { label: 'Marketing', value: 'Marketing' },
+        ];
+      } else if (event?.value?.startsWith('3')) {
+        this.disciplinas = [
+          { label: 'Práticas em Rotinas Administrativas', value: 'Práticas em Rotinas Administrativas' },
+          { label: 'Gestão Financeira', value: 'Gestão Financeira' },
+          { label: 'Gestão da Produção', value: 'Gestão da Produção' },
+        ];
+      }
+    } else if (event?.value?.includes('Ensino Técnico Integrado em Vendas')) {
+      if (event?.value?.startsWith('1')) {
+        this.disciplinas = [
+          { label: 'Empreendedorismo', value: 'Empreendedorismo' },
+          { label: 'Gestão de Vendas I', value: 'Gestão de Vendas I' },
+          { label: 'Gestão Empresarial I', value: 'Gestão Empresarial I' },
+          { label: 'Tecnologia da Informação', value: 'Tecnologia da Informação' },
+        ];
+      } else if (event?.value?.startsWith('2')) {
+        this.disciplinas = [
+          { label: 'Gestão de Vendas II', value: 'Gestão de Vendas II' },
+          { label: 'Gestão Financeira', value: 'Gestão Financeira' },
+          { label: 'Legislação Comercial', value: 'Legislação Comercial' },
+          { label: 'Logística', value: 'Logística' },
+        ];
+      } else if (event?.value?.startsWith('3')) {
+        this.disciplinas = [
+          { label: 'Gestão Empresarial II', value: 'Gestão Empresarial II' },
+          { label: 'Gestão Financeira II', value: 'Gestão Financeira II' },
+          { label: 'Projetos', value: 'Projetos' },
+        ];
+      }
     } else {
       this.disciplinas = [];
     }
 
-    if (event?.value?.includes('Ensino Técnico')) {
+    if (event?.value?.includes('Ensino Técnico Agrícola')) {
       this.planejamentoForm.addControl('outrasHabilidades', new FormControl());
       this.planejamentoForm.addControl('outrosCriterios', new FormControl());
     } else {
@@ -848,7 +938,7 @@ export class PlanejamentoComponent {
         );
     }
 
-    if (event?.value?.includes('Ensino Técnico')) {
+    if (event?.value?.includes('Ensino Técnico Agrícola')) {
       if (event?.value?.includes('1º Ano')) {
         this.referencias.push(
           'CASTRO, F. S.; VASCONCELOS, P. R. Zootecnia e produção de ruminantes e não ruminantes. Porto Alegre: SAGAH, 2019.',
@@ -957,8 +1047,8 @@ export class PlanejamentoComponent {
         );
       }
     } else {
-      if (this.referencias.length > 8) {
-        this.referencias = this.referencias.slice(0, 5);
+      if (this.referencias.length > 9) {
+        this.referencias = this.referencias.slice(0, 9);
       }
     }
 
@@ -986,12 +1076,7 @@ export class PlanejamentoComponent {
     this.competencia.setValue(undefined);
     this.competencia.updateValueAndValidity();
 
-    let isEnsinoFundamental =
-      this.serieAno.value?.includes('Ensino Fundamental');
-    let isEnsinoMedio = this.serieAno.value?.includes('Ensino Médio');
-    let isEnsinoTecnico = this.serieAno.value?.includes('Ensino Técnico');
-
-    if (isEnsinoFundamental) {
+    if (this.isEnsinoFundamental) {
       this.competencias = CompetenciaUtil.competenciasAnosFinais;
       this.competencias = this.competencias.filter((t) =>
         event.value?.includes(t.Disciplina),
@@ -1106,7 +1191,7 @@ export class PlanejamentoComponent {
             (t) => t.Disciplina == 'Matemática',
           );
       }
-    } else if (isEnsinoMedio) {
+    } else if (this.isEnsinoMedio) {
       this.competencias = CompetenciaUtil.competenciasEnsinoMedio;
       this.competencias = this.competencias.filter((t) =>
         event.value?.includes(t.Area),
@@ -1138,7 +1223,6 @@ export class PlanejamentoComponent {
     }
 
     if (
-      !this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       this.escola.value != 'CEJA'
@@ -1186,7 +1270,7 @@ export class PlanejamentoComponent {
     this.criteriosAvaliacao.updateValueAndValidity();
 
     //Ajustes CEDUP
-    if (isEnsinoTecnico) {
+    if (this.isEnsinoTecnicoAgricola) {
       this.competenciasGerais =
         CompetenciaUtil.competenciasGeraisTecnicoAgricola.filter((t) =>
           event.value?.competenciasGerais?.includes(t.numero),
@@ -1237,7 +1321,7 @@ export class PlanejamentoComponent {
 
   onChangeCompetencia(event: ListboxChangeEvent) {
     if (
-      this.serieAno.value?.includes('Ensino Técnico') &&
+      this.serieAno.value?.includes('Ensino Técnico Agrícola') &&
       this.escola.value?.includes('CEDUP')
     ) {
       if (event.value?.length > 3) {
@@ -1392,7 +1476,7 @@ export class PlanejamentoComponent {
         CriterioUtil.criteriosEnsinoFundamental.filter((t) =>
           this.habilidade.value?.some((r: any) => r.Codigo == t.codigo),
         );
-    } else if (this.serieAno.value?.includes('Ensino Técnico')) {
+    } else if (this.serieAno.value?.includes('Ensino Técnico Agrícola')) {
       this.criteriosDeAvaliacao = CriterioUtil.criteriosTecnicoAgricola.filter(
         (t) => this.habilidade.value?.some((r: any) => r.id == t.habilidade),
       );
@@ -1572,10 +1656,6 @@ export class PlanejamentoComponent {
       return;
     }
 
-    let isEnsinoMedio = this.serieAno.value?.includes('Ensino Médio');
-    let isEnsinoFundamental =
-      this.serieAno.value?.includes('Ensino Fundamental');
-    let isEnsinoTecnico = this.serieAno.value?.includes('Ensino Técnico');
     const dados = structuredClone(this.planejamentoForm.getRawValue());
 
     if (dados.outrasReferencias && dados.outrasReferencias.length > 0) {
@@ -1683,12 +1763,12 @@ export class PlanejamentoComponent {
 
     if (dados.escola == 'CEJA') {
       doc.text('PLANO DE AULA', 89, 50);
-    } else if (isEnsinoMedio) {
+    } else if (this.isEnsinoMedio) {
       doc.text('PLANO DE AULA - ENSINO MÉDIO', 70, 50);
-    } else if (isEnsinoFundamental) {
+    } else if (this.isEnsinoFundamental) {
       doc.text('PLANO DE AULA', 89, 50);
       doc.text('NO ENSINO FUNDAMENTAL', 75, 56);
-    } else if (isEnsinoTecnico) {
+    } else if (this.isEnsinoTecnicoAgricola) {
       doc.text('PLANO DE AULA - ENSINO TÉCNICO', 70, 50);
     }
 
@@ -1734,7 +1814,7 @@ export class PlanejamentoComponent {
     }
     body.push(['Professor', dados.professor ?? '']);
 
-    if (isEnsinoTecnico && dados.competenciaGeral) {
+    if (this.isEnsinoTecnicoAgricola && dados.competenciaGeral) {
       body.push([
         'Competência Geral',
         dados.competenciaGeral
@@ -1758,7 +1838,6 @@ export class PlanejamentoComponent {
     }
 
     if (
-      !isEnsinoTecnico &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       dados.escola != 'CEJA'
@@ -1771,7 +1850,7 @@ export class PlanejamentoComponent {
       ]);
     }
 
-    if (isEnsinoFundamental && this.disciplina.value?.includes('Artes')) {
+    if (this.isEnsinoFundamental && this.disciplina.value?.includes('Artes')) {
       body.push([
         'Habilidade',
         'Artes Visuais\n\n' +
@@ -1793,7 +1872,7 @@ export class PlanejamentoComponent {
       ]);
     } else {
       body.push([
-        isEnsinoMedio && dados?.disciplina?.includes('Língua Portuguesa')
+        this.isEnsinoMedio && dados?.disciplina?.includes('Língua Portuguesa')
           ? 'Habilidade da Área de Linguagens'
           : 'Habilidade',
         dados.habilidade
@@ -1809,7 +1888,7 @@ export class PlanejamentoComponent {
       ]);
     }
 
-    if (this.serieAno.value?.includes('Ensino Técnico')) {
+    if (this.serieAno.value?.includes('Ensino Técnico Agricola')) {
       body.push(['Outras habilidades', dados.outrasHabilidades ?? '']);
     }
 
@@ -1835,7 +1914,6 @@ export class PlanejamentoComponent {
       body.push(['Habilidades de Língua Portuguesa', texto ?? '']);
     }
     if (
-      !isEnsinoTecnico &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       dados.escola != 'CEJA'
@@ -1886,7 +1964,6 @@ export class PlanejamentoComponent {
     }
 
     if (
-      !isEnsinoTecnico &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       this.escola.value != 'CEJA'
@@ -1918,7 +1995,7 @@ export class PlanejamentoComponent {
       ]);
     }
 
-    if (this.serieAno.value?.includes('Ensino Técnico')) {
+    if (this.serieAno.value?.includes('Ensino Técnico Agrícola')) {
       body.push(['Outros critérios', dados.outrosCriterios ?? '']);
     }
 
@@ -1998,7 +2075,7 @@ export class PlanejamentoComponent {
       .join('\n');
   }
 
-  reload(){
+  reload() {
     window.location.reload();
   }
 }
