@@ -191,7 +191,7 @@
             } @else {
             <span class="text-xl font-semibold">Habilidades</span>
             }
-            <span class="text-color-secondary"> (max. 3)</span>
+            <span class="text-color-secondary">{{escola.value == 'CEJA'? '(max. 5)' : '(max. 3)'}}</span>
             <div class="bg-teal-500 max-w-full mt-1 mb-2" style="height: 2px;"></div>
             @if (!(serieAno.valid && disciplina.valid)) {
             <span class="font-semibold">Selecione Série/Ano e Disciplina para listar as habilidades!</span>

@@ -67,11 +67,28 @@ export class PlanejamentoComponent {
   seriesAnosSelecionaveis: any[] = [];
   disciplinas: any[] = [];
 
-  get isEnsinoTecnicoVendas(): boolean { return this.serieAno?.value?.includes('Ensino Técnico Integrado em Vendas') ?? false;} 
-  get isEnsinoTecnicoAdministracao(): boolean { return this.serieAno?.value?.includes('Ensino Técnico Integrado em Administração') ?? false;}
-  get isEnsinoTecnicoAgricola(): boolean { return this.serieAno?.value?.includes('Ensino Técnico Agrícola') ?? false;}
-  get isEnsinoFundamental(): boolean { return this.serieAno?.value?.includes('Ensino Fundamental') ?? false;}
-  get isEnsinoMedio(): boolean { return this.serieAno?.value?.includes('Ensino Médio') ?? false;}
+  get isEnsinoTecnicoVendas(): boolean {
+    return (
+      this.serieAno?.value?.includes('Ensino Técnico Integrado em Vendas') ??
+      false
+    );
+  }
+  get isEnsinoTecnicoAdministracao(): boolean {
+    return (
+      this.serieAno?.value?.includes(
+        'Ensino Técnico Integrado em Administração',
+      ) ?? false
+    );
+  }
+  get isEnsinoTecnicoAgricola(): boolean {
+    return this.serieAno?.value?.includes('Ensino Técnico Agrícola') ?? false;
+  }
+  get isEnsinoFundamental(): boolean {
+    return this.serieAno?.value?.includes('Ensino Fundamental') ?? false;
+  }
+  get isEnsinoMedio(): boolean {
+    return this.serieAno?.value?.includes('Ensino Médio') ?? false;
+  }
 
   escolas = [
     {
@@ -260,7 +277,7 @@ export class PlanejamentoComponent {
     'Horta ou jardins',
     'Auditório',
     'Caixa de som',
-    'Dicionário'
+    'Dicionário',
   ];
 
   areasCeja = [
@@ -558,6 +575,18 @@ export class PlanejamentoComponent {
         new FormControl(undefined, Validators.required),
       );
       this.planejamentoForm.removeValidators(this.recursoValidator);
+
+      this.planejamentoForm.addControl('areaLinguagens', new FormControl());
+      this.planejamentoForm.addControl('areaMatematica', new FormControl());
+      this.planejamentoForm.addControl(
+        'areaCienciasNatureza',
+        new FormControl(),
+      );
+
+      this.planejamentoForm.addControl(
+        'areaCienciasHumanas',
+        new FormControl(),
+      );
     } else {
       this.criteriosAvaliacao.addValidators([
         Validators.required,
@@ -867,7 +896,9 @@ export class PlanejamentoComponent {
           },
         ];
       }
-    } else if (event?.value?.includes('Ensino Técnico Integrado em Administração')) {
+    } else if (
+      event?.value?.includes('Ensino Técnico Integrado em Administração')
+    ) {
       if (event?.value?.startsWith('1')) {
         this.disciplinas = [
           { label: 'Administração', value: 'Administração' },
@@ -884,7 +915,10 @@ export class PlanejamentoComponent {
         ];
       } else if (event?.value?.startsWith('3')) {
         this.disciplinas = [
-          { label: 'Práticas em Rotinas Administrativas', value: 'Práticas em Rotinas Administrativas' },
+          {
+            label: 'Práticas em Rotinas Administrativas',
+            value: 'Práticas em Rotinas Administrativas',
+          },
           { label: 'Gestão Financeira', value: 'Gestão Financeira' },
           { label: 'Gestão da Produção', value: 'Gestão da Produção' },
         ];
@@ -895,7 +929,10 @@ export class PlanejamentoComponent {
           { label: 'Empreendedorismo', value: 'Empreendedorismo' },
           { label: 'Gestão de Vendas I', value: 'Gestão de Vendas I' },
           { label: 'Gestão Empresarial I', value: 'Gestão Empresarial I' },
-          { label: 'Tecnologia da Informação', value: 'Tecnologia da Informação' },
+          {
+            label: 'Tecnologia da Informação',
+            value: 'Tecnologia da Informação',
+          },
         ];
       } else if (event?.value?.startsWith('2')) {
         this.disciplinas = [
@@ -1222,7 +1259,8 @@ export class PlanejamentoComponent {
       }
     }
 
-    if (!this.serieAno.value?.includes('Ensino Técnico') &&
+    if (
+      !this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       this.escola.value != 'CEJA'
@@ -1379,7 +1417,7 @@ export class PlanejamentoComponent {
     }
     this.habilidade.updateValueAndValidity();
 
-    if ( 
+    if (
       this.disciplina.value ||
       this.disciplina.value?.includes('Língua Portuguesa')
     ) {
@@ -1458,11 +1496,18 @@ export class PlanejamentoComponent {
   }
 
   onChangeHabilidade(event: ListboxChangeEvent) {
-    if (event.value?.length > 3) {
+    if (this.escola.value != 'CEJA' && event.value?.length > 3) {
       event.value?.pop();
       this.messageService.add({
         severity: 'info',
         detail: 'Máximo de três habilidades por plano de aula!',
+        summary: 'Aviso',
+      });
+    } else if (this.escola.value == 'CEJA' && event.value?.length > 5) {
+      event.value?.pop();
+      this.messageService.add({
+        severity: 'info',
+        detail: 'Máximo de cinco habilidades por plano de aula!',
         summary: 'Aviso',
       });
     }
@@ -1570,24 +1615,6 @@ export class PlanejamentoComponent {
   }
 
   onChangeAreaCeja(event: DropdownChangeEvent) {
-    this.planejamentoForm.addControl(
-      'areaLinguagens',
-      new FormControl(undefined, Validators.required),
-    );
-    this.planejamentoForm.addControl(
-      'areaMatematica',
-      new FormControl(undefined, Validators.required),
-    );
-    this.planejamentoForm.addControl(
-      'areaCienciasNatureza',
-      new FormControl(undefined, Validators.required),
-    );
-
-    this.planejamentoForm.addControl(
-      'areaCienciasHumanas',
-      new FormControl(undefined, Validators.required),
-    );
-
     if (
       this.serieAno.value &&
       this.serieAno.value[0].includes('Ensino Fundamental')
@@ -1837,7 +1864,8 @@ export class PlanejamentoComponent {
       body.push(['Questão Motriz', dados.questaoMotriz ?? '']);
     }
 
-    if (!this.serieAno.value?.includes('Ensino Técnico') &&
+    if (
+      !this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       dados.escola != 'CEJA'
@@ -1913,7 +1941,8 @@ export class PlanejamentoComponent {
 
       body.push(['Habilidades de Língua Portuguesa', texto ?? '']);
     }
-    if (!this.serieAno.value?.includes('Ensino Técnico') &&
+    if (
+      !this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       dados.escola != 'CEJA'
@@ -1963,7 +1992,8 @@ export class PlanejamentoComponent {
       body.push(['Objetos de conhecimento', dados.objetoConhecimento ?? '']);
     }
 
-    if (!this.serieAno.value?.includes('Ensino Técnico') &&
+    if (
+      !this.serieAno.value?.includes('Ensino Técnico') &&
       (this.disciplina.value?.includes('Língua Portuguesa') ||
         this.disciplina.value?.includes('Matemática')) &&
       this.escola.value != 'CEJA'
