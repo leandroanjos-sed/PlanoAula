@@ -1245,6 +1245,41 @@ export class PlanejamentoComponent {
             (t) => t.Area == 'Linguagens e suas Tecnologias',
           ),
         );
+
+        this.habilidadesRecomposicaoAprendizagem =
+          HabilidadeUtil.habilidadesAnosIniciais.filter((t) =>
+            t.Disciplina.includes('Língua Portuguesa'),
+          );
+        this.habilidadesRecomposicaoAprendizagem.push(
+          ...HabilidadeUtil.habilidadesAnosFinais.filter((t) =>
+            t.Disciplina.includes('Língua Portuguesa'),
+          ),
+        );
+        if (this.serieAno.value[0] > 1) {
+          this.habilidadesRecomposicaoAprendizagem.push(
+            ...HabilidadeUtil.habilidadesEnsinoMedio.filter(
+              (t) =>
+                t.Area?.includes('Linguagens e suas Tecnologias') &&
+                this.competencia.value
+                  ?.map((c: any) => c.Numero + '')
+                  .includes(t.Competencia as unknown as number),
+            ),
+          );
+          const numeros = new Set<number>(
+            this.competencia.value?.map((c: any) => c.Numero) ?? [],
+          );
+          this.habilidadesRecomposicaoAprendizagem.push(
+            ...HabilidadeUtil.habilidadesLinguaPortuguesaEM
+              .map((grupo) => ({
+                ...grupo,
+                items: grupo.items.filter((t) =>
+                  t.Competencia.some((comp) => numeros.has(comp)),
+                ),
+              }))
+              .filter((grupo) => grupo.items.length > 0)
+              .flatMap((item) => item.items),
+          );
+        }
       }
       if (this.disciplina.value?.includes('Matemática')) {
         this.competenciasRecomposicao =
@@ -1256,6 +1291,27 @@ export class PlanejamentoComponent {
             (t) => t.Area == 'Matemática e suas Tecnologias',
           ),
         );
+
+        this.habilidadesRecomposicaoAprendizagem =
+          HabilidadeUtil.habilidadesAnosIniciais.filter((t) =>
+            t.Disciplina.includes('Matemática'),
+          );
+        this.habilidadesRecomposicaoAprendizagem.push(
+          ...HabilidadeUtil.habilidadesAnosFinais.filter((t) =>
+            t.Disciplina.includes('Matemática'),
+          ),
+        );
+        if (this.serieAno.value[0] > 1) {
+          this.habilidadesRecomposicaoAprendizagem.push(
+            ...HabilidadeUtil.habilidadesEnsinoMedio.filter(
+              (t) =>
+                t.Area?.includes('Matemática') &&
+                this.competencia.value
+                  ?.map((c: any) => c.Numero + '')
+                  .includes(t.Competencia as unknown as number),
+            ),
+          );
+        }
       }
     }
 
@@ -1379,7 +1435,6 @@ export class PlanejamentoComponent {
       });
     }
 
-    
     if (this.isEnsinoMedio) {
       this.habilidades = HabilidadeUtil.habilidadesEnsinoMedio;
 
@@ -1416,72 +1471,6 @@ export class PlanejamentoComponent {
       ]);
     }
     this.habilidade.updateValueAndValidity();
-
-    if (
-      this.disciplina.value ||
-      this.disciplina.value?.includes('Língua Portuguesa')
-    ) {
-      this.habilidadesRecomposicaoAprendizagem =
-        HabilidadeUtil.habilidadesAnosIniciais.filter((t) =>
-          t.Disciplina.includes('Língua Portuguesa'),
-        );
-      this.habilidadesRecomposicaoAprendizagem.push(
-        ...HabilidadeUtil.habilidadesAnosFinais.filter((t) =>
-          t.Disciplina.includes('Língua Portuguesa'),
-        ),
-      );
-      if (this.serieAno.value[0] > 1) {
-        this.habilidadesRecomposicaoAprendizagem.push(
-          ...HabilidadeUtil.habilidadesEnsinoMedio.filter(
-            (t) =>
-              t.Area?.includes('Linguagens e suas Tecnologias') &&
-              this.competencia.value
-                ?.map((c: any) => c.Numero + '')
-                .includes(t.Competencia as unknown as number),
-          ),
-        );
-        const numeros = new Set<number>(
-          this.competencia.value?.map((c: any) => c.Numero) ?? [],
-        );
-        this.habilidadesRecomposicaoAprendizagem.push(
-          ...HabilidadeUtil.habilidadesLinguaPortuguesaEM
-            .map((grupo) => ({
-              ...grupo,
-              items: grupo.items.filter((t) =>
-                t.Competencia.some((comp) => numeros.has(comp)),
-              ),
-            }))
-            .filter((grupo) => grupo.items.length > 0)
-            .flatMap((item) => item.items),
-        );
-      }
-    }
-
-    if (
-      this.disciplina.value ||
-      this.disciplina.value?.includes('Matemática')
-    ) {
-      this.habilidadesRecomposicaoAprendizagem =
-        HabilidadeUtil.habilidadesAnosIniciais.filter((t) =>
-          t.Disciplina.includes('Matemática'),
-        );
-      this.habilidadesRecomposicaoAprendizagem.push(
-        ...HabilidadeUtil.habilidadesAnosFinais.filter((t) =>
-          t.Disciplina.includes('Matemática'),
-        ),
-      );
-      if (this.serieAno.value[0] > 1) {
-        this.habilidadesRecomposicaoAprendizagem.push(
-          ...HabilidadeUtil.habilidadesEnsinoMedio.filter(
-            (t) =>
-              t.Area?.includes('Matemática') &&
-              this.competencia.value
-                ?.map((c: any) => c.Numero + '')
-                .includes(t.Competencia as unknown as number),
-          ),
-        );
-      }
-    }
   }
 
   onChangeCompetenciaGeral() {
