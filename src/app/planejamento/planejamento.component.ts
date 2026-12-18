@@ -1379,8 +1379,8 @@ export class PlanejamentoComponent {
       });
     }
 
-    let isEnsinoMedio = this.serieAno.value?.includes('Ensino Médio');
-    if (isEnsinoMedio) {
+    
+    if (this.isEnsinoMedio) {
       this.habilidades = HabilidadeUtil.habilidadesEnsinoMedio;
 
       this.habilidades = this.habilidades.filter(
