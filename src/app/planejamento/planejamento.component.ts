@@ -1569,7 +1569,7 @@ export class PlanejamentoComponent {
     this.adaptacaoCurricular.updateValueAndValidity();
   }
 
-  onChangeAreaCeja(event: MultiSelectChangeEvent) {
+  onChangeAreaCeja(event: DropdownChangeEvent) {
     this.planejamentoForm.addControl(
       'areaLinguagens',
       new FormControl(undefined, Validators.required),
@@ -1616,7 +1616,7 @@ export class PlanejamentoComponent {
       this.messageService.add({
         severity: 'info',
         detail:
-          'Para o recesso o plano deve ser preenchido diretamente no professor online!',
+          'Para o recesso o plano deve ser preenchido somente no professor online!',
         summary: 'RECESSO',
       });
     }

@@ -600,7 +600,7 @@ export class HabilidadeUtil {
       SerieOrigem: '',
       Codigo: 'EM13LGG403',
       Habilidade:
-        'Fazer uso do inglês como língua de comunicação global, levando em conta a multiplicidade e variedade de usos, usuários e funções dessa língua no mundo contemporâneo.',
+        'Fazer uso do inglês/espanhol como língua de comunicação global, levando em conta a multiplicidade e variedade de usos, usuários e funções dessa língua no mundo contemporâneo.',
     },
     {
       Area: 'Linguagens e suas Tecnologias',

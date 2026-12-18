@@ -83,9 +83,9 @@
                 </div>
                 <div class="col-12 md:col-6 p-1">
                     <label for="ddAreaCeja" class="font-semibold">Área:*</label>
-                    <p-multiSelect id="ddAreaCeja" formControlName="areaCeja" [options]="areasCeja"
+                    <p-dropdown id="ddAreaCeja" formControlName="areaCeja" [options]="areasCeja"
                         placeholder="Selecione uma area" styleClass="w-full" (onChange)="onChangeAreaCeja($event)">
-                    </p-multiSelect>
+                    </p-dropdown>
                     @if (areaCeja != undefined && areaCeja.invalid && (areaCeja.dirty || areaCeja.touched)) {
                     <small class="p-error">O campo é obrigatório</small>
                     }
